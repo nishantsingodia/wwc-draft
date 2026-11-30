@@ -518,5 +518,25 @@
   "MOBAN": {
     "flag": "🇧🇩",
     "name": "Bangladesh"
+  },
+  "MONAM2": {
+    "flag": "🏏",
+    "name": "Namibia"
+  },
+  "MOUGA": {
+    "flag": "🏏",
+    "name": "Uganda"
+  },
+  "MONEP": {
+    "flag": "🏏",
+    "name": "Nepal"
+  },
+  "MOCAN": {
+    "flag": "🏏",
+    "name": "Canada"
+  },
+  "MOUNI": {
+    "flag": "🏏",
+    "name": "United Arab Emirates"
   }
 }

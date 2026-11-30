@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1137,
+ "count": 1180,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -7340,7 +7340,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "European T20 Premier League 2026",
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "cricinfo_id": "960361",
    "cricsheet_id": "b410bd3d",
@@ -7701,7 +7702,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "cricinfo_id": "794713",
    "cricsheet_id": "e3386c8a",
@@ -8862,7 +8864,8 @@
    "tours": [
     "The Hundred Men's Competition 2026",
     "Afghanistan vs Zimbabwe in UAE 2026 (T20I)",
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "cricinfo_id": "793463",
    "cricsheet_id": "5f547c8b",
@@ -13345,11 +13348,13 @@
   },
   "ci:1419054": {
    "aliases": [
+    "yuvraaj samra",
     "yuvraj samra",
     "yuvraj singh samra"
    ],
    "tours": [
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Yuvraj Samra",
    "cricinfo_id": "1419054",
@@ -14246,7 +14251,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Jan Balt",
    "cricinfo_id": "1178066",
@@ -14264,7 +14270,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Jack Brassell",
    "cricinfo_id": "1310415",
@@ -14282,7 +14289,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Jan Frylinck",
    "cricinfo_id": "482478",
@@ -14300,7 +14308,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Zane Green",
    "cricinfo_id": "596664",
@@ -14317,7 +14326,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Max Heingo",
    "cricinfo_id": "1495161",
@@ -14334,7 +14344,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Malan Kruger",
    "cricinfo_id": "574638",
@@ -14367,7 +14378,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Bernard Scholtz",
    "cricinfo_id": "330223",
@@ -14383,7 +14395,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "JJ Smit",
    "cricinfo_id": "553821",
@@ -14415,7 +14428,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Louren Steenkamp",
    "cricinfo_id": "596087",
@@ -14445,7 +14459,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Ruben Trumpelmann",
    "cricinfo_id": "698317",
@@ -14462,7 +14477,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Michael van Lingen",
    "cricinfo_id": "833777",
@@ -15879,7 +15895,8 @@
     "dipendra singh airee"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Dipendra Singh Airee",
    "cricinfo_id": "794707",
@@ -15894,7 +15911,8 @@
     "aasif sheikh"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Aarif Sheikh",
    "cricinfo_id": "701217",
@@ -15908,7 +15926,8 @@
     "gulsan jha"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Gulsan Jha",
    "cricinfo_id": "1253822",
@@ -15936,7 +15955,8 @@
     "karan kc"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Karan KC",
    "cricinfo_id": "800675",
@@ -15990,7 +16010,8 @@
     "rohit paudel"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Rohit Paudel",
    "cricinfo_id": "1072488",
@@ -16001,11 +16022,13 @@
   },
   "ci:913853": {
    "aliases": [
+    "lakita rajbanshi",
     "lalit narayan rajbanshi",
     "lalit rajbanshi"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Lalit Rajbanshi",
    "cricinfo_id": "913853",
@@ -16033,7 +16056,8 @@
     "nandan yadav"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Nandan Yadav",
    "draft_id": 11272,
@@ -16598,7 +16622,8 @@
    ],
    "tours": [
     "Namibia T20I Tri-Series 2026",
-    "Ireland tour of Namibia 2026 (ODI)"
+    "Ireland tour of Namibia 2026 (ODI)",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Gerhard Erasmus",
    "draft_id": 10922,
@@ -18004,7 +18029,8 @@
     "vriitya aravind"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Vriitya Aravind",
    "draft_id": 11816,
@@ -18043,7 +18069,8 @@
     "khuzaima tanveer"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Khuzaima Tanveer",
    "cricinfo_id": "1460551",
@@ -18157,7 +18184,8 @@
     "ali naseer"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Ali Naseer",
    "cricinfo_id": "1212829",
@@ -18182,7 +18210,8 @@
     "junaid siddique"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Junaid Siddique",
    "draft_id": 11861,
@@ -18218,7 +18247,8 @@
     "tanish suri"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Tanish Suri",
    "draft_id": 11872,
@@ -18324,7 +18354,8 @@
     "dhruv parashar"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Dhruv Parashar",
    "cricinfo_id": "1294144",
@@ -18366,7 +18397,8 @@
     "aayan afzal khan"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Aayan Afzal Khan",
    "cricinfo_id": "1241265",
@@ -18525,7 +18557,8 @@
     "muhammad rohid"
    ],
    "tours": [
-    "International League T20 2026"
+    "International League T20 2026",
+    "ICC Cricket World Cup Qualifier Play-off 2026"
    ],
    "display": "Muhammad Rohid",
    "cricinfo_id": "1410354",
@@ -18676,6 +18709,560 @@
    "cricsheet_id": "aa467af0",
    "espn_id": "932665",
    "draft_id": 11971,
+   "auction_id": null
+  },
+  "uncapped:tim-short": {
+   "aliases": [
+    "tim short"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Tim Short",
+   "draft_id": 11976,
+   "auction_id": null
+  },
+  "ci:695271": {
+   "aliases": [
+    "willem myburgh"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Willem Myburgh",
+   "cricinfo_id": "695271",
+   "cricsheet_id": "f1a042e5",
+   "espn_id": "695271",
+   "draft_id": 11983,
+   "auction_id": null
+  },
+  "ci:1129565": {
+   "aliases": [
+    "riazat ali shah"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Riazat Ali Shah",
+   "cricinfo_id": "1129565",
+   "cricsheet_id": "269cc4ff",
+   "espn_id": "1129565",
+   "draft_id": 11989,
+   "auction_id": null
+  },
+  "ci:1280697": {
+   "aliases": [
+    "joseph baguma"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Joseph Baguma",
+   "cricinfo_id": "1280697",
+   "cricsheet_id": "8b46fc4f",
+   "espn_id": "1280697",
+   "draft_id": 11990,
+   "auction_id": null
+  },
+  "ci:1151338": {
+   "aliases": [
+    "bilal hassan"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Bilal Hassan",
+   "cricinfo_id": "1151338",
+   "cricsheet_id": "1a9e9efe",
+   "espn_id": "1151338",
+   "draft_id": 11991,
+   "auction_id": null
+  },
+  "ci:1107651": {
+   "aliases": [
+    "cosmas kyewuta"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Cosmas Kyewuta",
+   "cricinfo_id": "1107651",
+   "cricsheet_id": "395695ce",
+   "espn_id": "1107651",
+   "draft_id": 11992,
+   "auction_id": null
+  },
+  "uncapped:juma-miyagi": {
+   "aliases": [
+    "juma miyagi"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Juma Miyagi",
+   "draft_id": 11993,
+   "auction_id": null
+  },
+  "uncapped:charles-musemez": {
+   "aliases": [
+    "charles musemez"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Charles Musemez",
+   "draft_id": 11994,
+   "auction_id": null
+  },
+  "ci:1280693": {
+   "aliases": [
+    "matthew musinguzi"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Matthew Musinguzi",
+   "cricinfo_id": "1280693",
+   "cricsheet_id": "34712b35",
+   "espn_id": "1280693",
+   "draft_id": 11995,
+   "auction_id": null
+  },
+  "ci:731523": {
+   "aliases": [
+    "dinesh nakrani"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Dinesh Nakrani",
+   "cricinfo_id": "731523",
+   "cricsheet_id": "46a7ac78",
+   "espn_id": "731523",
+   "draft_id": 11996,
+   "auction_id": null
+  },
+  "uncapped:robinson-obuya": {
+   "aliases": [
+    "robinson obuya"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Robinson Obuya",
+   "draft_id": 11997,
+   "auction_id": null
+  },
+  "uncapped:olipa-gerald": {
+   "aliases": [
+    "olipa gerald"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Olipa Gerald",
+   "draft_id": 11998,
+   "auction_id": null
+  },
+  "uncapped:sarvesh-patil": {
+   "aliases": [
+    "sarvesh patil"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Sarvesh Patil",
+   "draft_id": 11999,
+   "auction_id": null
+  },
+  "ci:796809": {
+   "aliases": [
+    "raghav dhawan"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Raghav Dhawan",
+   "cricinfo_id": "796809",
+   "cricsheet_id": "ac64c2ef",
+   "espn_id": "796809",
+   "draft_id": 12000,
+   "auction_id": null
+  },
+  "ci:1178061": {
+   "aliases": [
+    "alpesh ramjani"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Alpesh Ramjani",
+   "cricinfo_id": "1178061",
+   "cricsheet_id": "30d8136b",
+   "espn_id": "1178061",
+   "draft_id": 12001,
+   "auction_id": null
+  },
+  "uncapped:sumeet-verma": {
+   "aliases": [
+    "sumeet verma"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Sumeet Verma",
+   "draft_id": 12002,
+   "auction_id": null
+  },
+  "uncapped:kenneth-waiswa": {
+   "aliases": [
+    "kenneth waiswa"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Kenneth Waiswa",
+   "draft_id": 12003,
+   "auction_id": null
+  },
+  "uncapped:abhishesh-gautam": {
+   "aliases": [
+    "abhishesh gautam"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Abhishesh Gautam",
+   "draft_id": 12006,
+   "auction_id": null
+  },
+  "ci:1290587": {
+   "aliases": [
+    "basir ahamad"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Basir Ahamad",
+   "cricinfo_id": "1290587",
+   "cricsheet_id": "218c7eab",
+   "espn_id": "1290587",
+   "draft_id": 12008,
+   "auction_id": null
+  },
+  "ci:1248357": {
+   "aliases": [
+    "dev khanal"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Dev Khanal",
+   "cricinfo_id": "1248357",
+   "cricsheet_id": "c4bc3b59",
+   "espn_id": "1248357",
+   "draft_id": 12012,
+   "auction_id": null
+  },
+  "ci:1247759": {
+   "aliases": [
+    "arjun kumal"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Arjun Kumal",
+   "cricinfo_id": "1247759",
+   "cricsheet_id": "2f7a41f8",
+   "espn_id": "1247759",
+   "draft_id": 12013,
+   "auction_id": null
+  },
+  "ci:960363": {
+   "aliases": [
+    "ishan pandey"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Ishan Pandey",
+   "cricinfo_id": "960363",
+   "cricsheet_id": "ed547c49",
+   "espn_id": "960363",
+   "draft_id": 12014,
+   "auction_id": null
+  },
+  "ci:414397": {
+   "aliases": [
+    "hamza tariq"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Hamza Tariq",
+   "cricinfo_id": "414397",
+   "cricsheet_id": "82e81007",
+   "espn_id": "414397",
+   "draft_id": 12019,
+   "auction_id": null
+  },
+  "ci:1444109": {
+   "aliases": [
+    "aaditya varadarajan"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Aaditya Varadarajan",
+   "cricinfo_id": "1444109",
+   "cricsheet_id": "e6ec6b42",
+   "espn_id": "1444109",
+   "draft_id": 12020,
+   "auction_id": null
+  },
+  "uncapped:toby-albert": {
+   "aliases": [
+    "toby albert"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Toby Albert",
+   "draft_id": 12021,
+   "auction_id": null
+  },
+  "ci:498372": {
+   "aliases": [
+    "ali nadeem"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Ali Nadeem",
+   "cricinfo_id": "498372",
+   "cricsheet_id": "02802468",
+   "espn_id": "498372",
+   "draft_id": 12022,
+   "auction_id": null
+  },
+  "uncapped:warren-campbell": {
+   "aliases": [
+    "warren campbell"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Warren Campbell",
+   "draft_id": 12023,
+   "auction_id": null
+  },
+  "uncapped:samit-gohel": {
+   "aliases": [
+    "samit gohel"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Samit Gohel",
+   "draft_id": 12024,
+   "auction_id": null
+  },
+  "ci:385938": {
+   "aliases": [
+    "kaleem sana"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Kaleem Sana",
+   "cricinfo_id": "385938",
+   "cricsheet_id": "14810ee7",
+   "espn_id": "385938",
+   "draft_id": 12025,
+   "auction_id": null
+  },
+  "ci:820685": {
+   "aliases": [
+    "nicholas kirton"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Nicholas Kirton",
+   "cricinfo_id": "820685",
+   "cricsheet_id": "6b75c2b1",
+   "espn_id": "820685",
+   "draft_id": 12026,
+   "auction_id": null
+  },
+  "ci:1193293": {
+   "aliases": [
+    "akhil kumar"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Akhil Kumar",
+   "cricinfo_id": "1193293",
+   "cricsheet_id": "2feb5b8d",
+   "espn_id": "1193293",
+   "draft_id": 12027,
+   "auction_id": null
+  },
+  "uncapped:sheel-patel": {
+   "aliases": [
+    "sheel patel"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Sheel Patel",
+   "draft_id": 12029,
+   "auction_id": null
+  },
+  "ci:1481834": {
+   "aliases": [
+    "shivam sharma"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Shivam Sharma",
+   "cricinfo_id": "1481834",
+   "cricsheet_id": "5bdeeed4",
+   "espn_id": "1481834",
+   "draft_id": 12030,
+   "auction_id": null
+  },
+  "ci:1481835": {
+   "aliases": [
+    "sukhjinder singh"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Sukhjinder Singh",
+   "cricinfo_id": "1481835",
+   "cricsheet_id": "ada72696",
+   "espn_id": "1481835",
+   "draft_id": 12031,
+   "auction_id": null
+  },
+  "ci:914503": {
+   "aliases": [
+    "harsh thaker"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Harsh Thaker",
+   "cricinfo_id": "914503",
+   "cricsheet_id": "c01d7726",
+   "espn_id": "914503",
+   "draft_id": 12032,
+   "auction_id": null
+  },
+  "ci:1174716": {
+   "aliases": [
+    "zahid shirzad"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Zahid Shirzad",
+   "cricinfo_id": "1174716",
+   "cricsheet_id": "5696c45d",
+   "espn_id": "1174716",
+   "draft_id": 12033,
+   "auction_id": null
+  },
+  "uncapped:rahul-chopra": {
+   "aliases": [
+    "rahul chopra"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Rahul Chopra",
+   "draft_id": 12034,
+   "auction_id": null
+  },
+  "uncapped:akshdeep-nath": {
+   "aliases": [
+    "akshdeep nath"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Akshdeep Nath",
+   "draft_id": 12036,
+   "auction_id": null
+  },
+  "ci:1532751": {
+   "aliases": [
+    "adeeb usmani"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Adeeb Usmani",
+   "cricinfo_id": "1532751",
+   "cricsheet_id": "fd7d703c",
+   "espn_id": "1532751",
+   "draft_id": 12037,
+   "auction_id": null
+  },
+  "uncapped:awais-ali-shah": {
+   "aliases": [
+    "awais ali shah"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Awais Ali Shah",
+   "draft_id": 12040,
+   "auction_id": null
+  },
+  "ci:1209110": {
+   "aliases": [
+    "basil hameed"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Basil Hameed",
+   "cricinfo_id": "1209110",
+   "cricsheet_id": "adbf0400",
+   "espn_id": "1209110",
+   "draft_id": 12041,
+   "auction_id": null
+  },
+  "ci:340854": {
+   "aliases": [
+    "harpreet singh"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Harpreet Singh",
+   "cricinfo_id": "340854",
+   "cricsheet_id": "28c78fb3",
+   "espn_id": "340854",
+   "draft_id": 12042,
+   "auction_id": null
+  },
+  "ci:1508988": {
+   "aliases": [
+    "muhammad shahdad"
+   ],
+   "tours": [
+    "ICC Cricket World Cup Qualifier Play-off 2026"
+   ],
+   "display": "Muhammad Shahdad",
+   "cricinfo_id": "1508988",
+   "cricsheet_id": "a8ac334b",
+   "espn_id": "1508988",
+   "draft_id": 12046,
    "auction_id": null
   }
  }

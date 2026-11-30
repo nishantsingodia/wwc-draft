@@ -20952,5 +20952,745 @@
     "team_code": "MOBAN",
     "efppm": 45.0,
     "pid": "ci:629059"
+  },
+  {
+    "id": 11975,
+    "name": "Gerhard Erasmus",
+    "country": "Namibia",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "MONAM2",
+    "efppm": 50.0,
+    "pid": "ci:519070"
+  },
+  {
+    "id": 11976,
+    "name": "Tim Short",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "uncapped:tim-short"
+  },
+  {
+    "id": 11977,
+    "name": "Jan Balt",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:1178066"
+  },
+  {
+    "id": 11978,
+    "name": "Jack Brassell",
+    "country": "Namibia",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:1310415"
+  },
+  {
+    "id": 11979,
+    "name": "Jan Frylinck",
+    "country": "Namibia",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "MONAM2",
+    "efppm": 50.0,
+    "pid": "ci:482478"
+  },
+  {
+    "id": 11980,
+    "name": "Zane Green",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:596664"
+  },
+  {
+    "id": 11981,
+    "name": "Max Heingo",
+    "country": "Namibia",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:1495161"
+  },
+  {
+    "id": 11982,
+    "name": "Malan Kruger",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:574638"
+  },
+  {
+    "id": 11983,
+    "name": "Willem Myburgh",
+    "country": "Namibia",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "MONAM2",
+    "efppm": 50.0,
+    "pid": "ci:695271"
+  },
+  {
+    "id": 11984,
+    "name": "Bernard Scholtz",
+    "country": "Namibia",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:330223"
+  },
+  {
+    "id": 11985,
+    "name": "JJ Smit",
+    "country": "Namibia",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:553821"
+  },
+  {
+    "id": 11986,
+    "name": "Louren Steenkamp",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:596087"
+  },
+  {
+    "id": 11987,
+    "name": "Ruben Trumpelmann",
+    "country": "Namibia",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:698317"
+  },
+  {
+    "id": 11988,
+    "name": "Michael van Lingen",
+    "country": "Namibia",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MONAM2",
+    "efppm": 45.0,
+    "pid": "ci:833777"
+  },
+  {
+    "id": 11989,
+    "name": "Riazat Ali Shah",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:1129565"
+  },
+  {
+    "id": 11990,
+    "name": "Joseph Baguma",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:1280697"
+  },
+  {
+    "id": 11991,
+    "name": "Bilal Hassan",
+    "country": "Uganda",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:1151338"
+  },
+  {
+    "id": 11992,
+    "name": "Cosmas Kyewuta",
+    "country": "Uganda",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:1107651"
+  },
+  {
+    "id": 11993,
+    "name": "Juma Miyagi",
+    "country": "Uganda",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:juma-miyagi"
+  },
+  {
+    "id": 11994,
+    "name": "Charles Musemez",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:charles-musemez"
+  },
+  {
+    "id": 11995,
+    "name": "Matthew Musinguzi",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:1280693"
+  },
+  {
+    "id": 11996,
+    "name": "Dinesh Nakrani",
+    "country": "Uganda",
+    "role": "AR",
+    "squad_number": 8,
+    "team_code": "MOUGA",
+    "efppm": 50.0,
+    "pid": "ci:731523"
+  },
+  {
+    "id": 11997,
+    "name": "Robinson Obuya",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:robinson-obuya"
+  },
+  {
+    "id": 11998,
+    "name": "Olipa Gerald",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:olipa-gerald"
+  },
+  {
+    "id": 11999,
+    "name": "Sarvesh Patil",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:sarvesh-patil"
+  },
+  {
+    "id": 12000,
+    "name": "Raghav Dhawan",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "ci:796809"
+  },
+  {
+    "id": 12001,
+    "name": "Alpesh Ramjani",
+    "country": "Uganda",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "MOUGA",
+    "efppm": 50.0,
+    "pid": "ci:1178061"
+  },
+  {
+    "id": 12002,
+    "name": "Sumeet Verma",
+    "country": "Uganda",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MOUGA",
+    "efppm": 45.0,
+    "pid": "uncapped:sumeet-verma"
+  },
+  {
+    "id": 12003,
+    "name": "Kenneth Waiswa",
+    "country": "Uganda",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "MOUGA",
+    "efppm": 50.0,
+    "pid": "uncapped:kenneth-waiswa"
+  },
+  {
+    "id": 12004,
+    "name": "Sandeep Lamichhane",
+    "country": "Nepal",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:960361"
+  },
+  {
+    "id": 12005,
+    "name": "Aasif Sheikh",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:701217"
+  },
+  {
+    "id": 12006,
+    "name": "Abhishesh Gautam",
+    "country": "Nepal",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "uncapped:abhishesh-gautam"
+  },
+  {
+    "id": 12007,
+    "name": "Dipendra Singh Airee",
+    "country": "Nepal",
+    "role": "AR",
+    "squad_number": 4,
+    "team_code": "MONEP",
+    "efppm": 50.0,
+    "pid": "ci:794707"
+  },
+  {
+    "id": 12008,
+    "name": "Basir Ahamad",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:1290587"
+  },
+  {
+    "id": 12009,
+    "name": "Kushal Bhurtel",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:794713"
+  },
+  {
+    "id": 12010,
+    "name": "Gulsan Jha",
+    "country": "Nepal",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "MONEP",
+    "efppm": 50.0,
+    "pid": "ci:1253822"
+  },
+  {
+    "id": 12011,
+    "name": "Karan KC",
+    "country": "Nepal",
+    "role": "AR",
+    "squad_number": 8,
+    "team_code": "MONEP",
+    "efppm": 50.0,
+    "pid": "ci:800675"
+  },
+  {
+    "id": 12012,
+    "name": "Dev Khanal",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:1248357"
+  },
+  {
+    "id": 12013,
+    "name": "Arjun Kumal",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:1247759"
+  },
+  {
+    "id": 12014,
+    "name": "Ishan Pandey",
+    "country": "Nepal",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "MONEP",
+    "efppm": 50.0,
+    "pid": "ci:960363"
+  },
+  {
+    "id": 12015,
+    "name": "Rohit Paudel",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:1072488"
+  },
+  {
+    "id": 12016,
+    "name": "Lakita Rajbanshi",
+    "country": "Nepal",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "ci:913853"
+  },
+  {
+    "id": 12017,
+    "name": "Rashid Khan",
+    "country": "Nepal",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "MONEP",
+    "efppm": 50.0,
+    "pid": "ci:793463"
+  },
+  {
+    "id": 12018,
+    "name": "Nandan Yadav",
+    "country": "Nepal",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MONEP",
+    "efppm": 45.0,
+    "pid": "uncapped:nandan-yadav"
+  },
+  {
+    "id": 12019,
+    "name": "Hamza Tariq",
+    "country": "Canada",
+    "role": "WK",
+    "squad_number": 1,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:414397"
+  },
+  {
+    "id": 12020,
+    "name": "Aaditya Varadarajan",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:1444109"
+  },
+  {
+    "id": 12021,
+    "name": "Toby Albert",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "uncapped:toby-albert"
+  },
+  {
+    "id": 12022,
+    "name": "Ali Nadeem",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:498372"
+  },
+  {
+    "id": 12023,
+    "name": "Warren Campbell",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "uncapped:warren-campbell"
+  },
+  {
+    "id": 12024,
+    "name": "Samit Gohel",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "uncapped:samit-gohel"
+  },
+  {
+    "id": 12025,
+    "name": "Kaleem Sana",
+    "country": "Canada",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:385938"
+  },
+  {
+    "id": 12026,
+    "name": "Nicholas Kirton",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:820685"
+  },
+  {
+    "id": 12027,
+    "name": "Akhil Kumar",
+    "country": "Canada",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "MOCAN",
+    "efppm": 50.0,
+    "pid": "ci:1193293"
+  },
+  {
+    "id": 12028,
+    "name": "Yuvraaj Samra",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:1419054"
+  },
+  {
+    "id": 12029,
+    "name": "Sheel Patel",
+    "country": "Canada",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "uncapped:sheel-patel"
+  },
+  {
+    "id": 12030,
+    "name": "Shivam Sharma",
+    "country": "Canada",
+    "role": "AR",
+    "squad_number": 12,
+    "team_code": "MOCAN",
+    "efppm": 50.0,
+    "pid": "ci:1481834"
+  },
+  {
+    "id": 12031,
+    "name": "Sukhjinder Singh",
+    "country": "Canada",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:1481835"
+  },
+  {
+    "id": 12032,
+    "name": "Harsh Thaker",
+    "country": "Canada",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "MOCAN",
+    "efppm": 50.0,
+    "pid": "ci:914503"
+  },
+  {
+    "id": 12033,
+    "name": "Zahid Shirzad",
+    "country": "Canada",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MOCAN",
+    "efppm": 45.0,
+    "pid": "ci:1174716"
+  },
+  {
+    "id": 12034,
+    "name": "Rahul Chopra",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "uncapped:rahul-chopra"
+  },
+  {
+    "id": 12035,
+    "name": "Aayan Afzal Khan",
+    "country": "United Arab Emirates",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1241265"
+  },
+  {
+    "id": 12036,
+    "name": "Akshdeep Nath",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "uncapped:akshdeep-nath"
+  },
+  {
+    "id": 12037,
+    "name": "Adeeb Usmani",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1532751"
+  },
+  {
+    "id": 12038,
+    "name": "Ali Naseer",
+    "country": "United Arab Emirates",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "MOUNI",
+    "efppm": 50.0,
+    "pid": "ci:1212829"
+  },
+  {
+    "id": 12039,
+    "name": "Vriitya Aravind",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "uncapped:vriitya-aravind"
+  },
+  {
+    "id": 12040,
+    "name": "Awais Ali Shah",
+    "country": "United Arab Emirates",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "MOUNI",
+    "efppm": 50.0,
+    "pid": "uncapped:awais-ali-shah"
+  },
+  {
+    "id": 12041,
+    "name": "Basil Hameed",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1209110"
+  },
+  {
+    "id": 12042,
+    "name": "Harpreet Singh",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:340854"
+  },
+  {
+    "id": 12043,
+    "name": "Junaid Siddique",
+    "country": "United Arab Emirates",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "uncapped:junaid-siddique"
+  },
+  {
+    "id": 12044,
+    "name": "Khuzaima Tanveer",
+    "country": "United Arab Emirates",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1460551"
+  },
+  {
+    "id": 12045,
+    "name": "Muhammad Rohid",
+    "country": "United Arab Emirates",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1410354"
+  },
+  {
+    "id": 12046,
+    "name": "Muhammad Shahdad",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "ci:1508988"
+  },
+  {
+    "id": 12047,
+    "name": "Dhruv Parashar",
+    "country": "United Arab Emirates",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "MOUNI",
+    "efppm": 50.0,
+    "pid": "ci:1294144"
+  },
+  {
+    "id": 12048,
+    "name": "Tanish Suri",
+    "country": "United Arab Emirates",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MOUNI",
+    "efppm": 45.0,
+    "pid": "uncapped:tanish-suri"
   }
 ]
