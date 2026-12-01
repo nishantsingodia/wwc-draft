@@ -538,5 +538,21 @@
   "MOUNI": {
     "flag": "🏏",
     "name": "United Arab Emirates"
+  },
+  "WOWES2": {
+    "flag": "🏏",
+    "name": "West Indies Women"
+  },
+  "WOPAK": {
+    "flag": "🏏",
+    "name": "Pakistan Women"
+  },
+  "WTWES2": {
+    "flag": "🏏",
+    "name": "West Indies Women"
+  },
+  "WTPAK": {
+    "flag": "🏏",
+    "name": "Pakistan Women"
   }
 }

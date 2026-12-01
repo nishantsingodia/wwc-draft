@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1180,
+ "count": 1187,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -1399,7 +1399,9 @@
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
     "West Indies Women tour of Zimbabwe 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "474308",
    "cricsheet_id": "d32cf49a",
@@ -1438,7 +1440,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1352172",
    "cricsheet_id": "e22f8ec1",
@@ -1458,7 +1462,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "355359",
    "cricsheet_id": "92cf79a8",
@@ -1478,7 +1484,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "The Hundred Women's Competition 2026",
     "Women's Caribbean Premier League 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "355349",
    "cricsheet_id": "53bee17f",
@@ -1501,7 +1509,9 @@
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
     "West Indies Women tour of Zimbabwe 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "474190",
    "cricsheet_id": "75820733",
@@ -1523,7 +1533,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "424631",
    "cricsheet_id": "a7cd72b2",
@@ -1542,7 +1554,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1268602",
    "cricsheet_id": "a2632c7c",
@@ -1562,7 +1576,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "661441",
    "cricsheet_id": "4b0e3049",
@@ -1582,7 +1598,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "355351",
    "cricsheet_id": "42d9dd09",
@@ -1601,7 +1619,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "769517",
    "cricsheet_id": "321c980e",
@@ -1640,7 +1660,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1268281",
    "cricsheet_id": "816af623",
@@ -1659,7 +1681,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "907733",
    "cricsheet_id": "b9fec7a5",
@@ -1678,7 +1702,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1204928",
    "cricsheet_id": "3faa312e",
@@ -1693,7 +1719,9 @@
     "muneeba ali siddiqi"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "941795",
    "cricsheet_id": "86fdf668",
@@ -1707,7 +1735,9 @@
     "gull feroza"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1144870",
    "cricsheet_id": "9ff1e91e",
@@ -1721,7 +1751,9 @@
     "ayesha zafar"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "915489",
    "cricsheet_id": "e15f4fa4",
@@ -1779,7 +1811,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1144886",
    "cricsheet_id": "ea9c54de",
@@ -1823,7 +1857,9 @@
     "nashra sandhu"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "941803",
    "cricsheet_id": "c981d3c2",
@@ -1880,7 +1916,9 @@
     "tuba hassan"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1204959",
    "cricsheet_id": "0d56e9a5",
@@ -1894,7 +1932,9 @@
     "tasmia rubab"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1405003",
    "cricsheet_id": "bf350134",
@@ -6575,7 +6615,9 @@
     "Ireland vs West Indies Women's ODI 2026",
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "cricinfo_id": "1352170",
    "cricsheet_id": "5215d4c3",
@@ -14984,7 +15026,9 @@
    "tours": [
     "Women's Caribbean Premier League 2026",
     "West Indies Women tour of Zimbabwe 2026 (ODI)",
-    "West Indies Women tour of Zimbabwe 2026 (T20I)"
+    "West Indies Women tour of Zimbabwe 2026 (T20I)",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "display": "Eboni Brathwaite",
    "cricinfo_id": "1526007",
@@ -15024,7 +15068,9 @@
     "syeda aroob shah"
    ],
    "tours": [
-    "Women's Caribbean Premier League 2026"
+    "Women's Caribbean Premier League 2026",
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
    ],
    "display": "Syeda Aroob Shah",
    "cricinfo_id": "1204960",
@@ -19263,6 +19309,108 @@
    "cricsheet_id": "a8ac334b",
    "espn_id": "1508988",
    "draft_id": 12046,
+   "auction_id": null
+  },
+  "ci:1523186": {
+   "aliases": [
+    "momina riasat"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Momina Riasat",
+   "cricinfo_id": "1523186",
+   "cricsheet_id": "27a9eb25",
+   "espn_id": "1523186",
+   "draft_id": 12067,
+   "auction_id": null
+  },
+  "ci:1204957": {
+   "aliases": [
+    "najiha alvi"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Najiha Alvi",
+   "cricinfo_id": "1204957",
+   "cricsheet_id": "faef39c1",
+   "espn_id": "1204957",
+   "draft_id": 12069,
+   "auction_id": null
+  },
+  "ci:1315572": {
+   "aliases": [
+    "sadaf shamas"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Sadaf Shamas",
+   "cricinfo_id": "1315572",
+   "cricsheet_id": "f19c8dc0",
+   "espn_id": "1315572",
+   "draft_id": 12071,
+   "auction_id": null
+  },
+  "ci:1352113": {
+   "aliases": [
+    "shawaal zulfiqar"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Shawaal Zulfiqar",
+   "cricinfo_id": "1352113",
+   "cricsheet_id": "adb2f55e",
+   "espn_id": "1352113",
+   "draft_id": 12072,
+   "auction_id": null
+  },
+  "uncapped:sidra-amin": {
+   "aliases": [
+    "sidra amin"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Sidra Amin",
+   "draft_id": 12073,
+   "auction_id": null
+  },
+  "ci:1341174": {
+   "aliases": [
+    "umm e hani"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Umm-e-Hani",
+   "cricinfo_id": "1341174",
+   "cricsheet_id": "6ee11109",
+   "espn_id": "1341174",
+   "draft_id": 12077,
+   "auction_id": null
+  },
+  "ci:941809": {
+   "aliases": [
+    "waheeda akhtar"
+   ],
+   "tours": [
+    "Pakistan Women tour of West Indies 2026 (ODI)",
+    "Pakistan Women tour of West Indies 2026 (T20I)"
+   ],
+   "display": "Waheeda Akhtar",
+   "cricinfo_id": "941809",
+   "cricsheet_id": "792d0178",
+   "espn_id": "941809",
+   "draft_id": 12078,
    "auction_id": null
   }
  }

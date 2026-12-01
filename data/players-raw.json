@@ -21692,5 +21692,605 @@
     "team_code": "MOUNI",
     "efppm": 45.0,
     "pid": "uncapped:tanish-suri"
+  },
+  {
+    "id": 12049,
+    "name": "Hayley Matthews",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:474308"
+  },
+  {
+    "id": 12050,
+    "name": "Chinelle Henry",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 2,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:474190"
+  },
+  {
+    "id": 12051,
+    "name": "Aaliyah Alleyne",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:661441"
+  },
+  {
+    "id": 12052,
+    "name": "Eboni Brathwaite",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:1526007"
+  },
+  {
+    "id": 12053,
+    "name": "Shemaine Campbelle",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:424631"
+  },
+  {
+    "id": 12054,
+    "name": "Jahzara Claxton",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 6,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:1352172"
+  },
+  {
+    "id": 12055,
+    "name": "Deandra Dottin",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:355349"
+  },
+  {
+    "id": 12056,
+    "name": "Afy Fletcher",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:355351"
+  },
+  {
+    "id": 12057,
+    "name": "Jannillea Glasgow",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:1268602"
+  },
+  {
+    "id": 12058,
+    "name": "Realeanna Grimmond",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:1352170"
+  },
+  {
+    "id": 12059,
+    "name": "Shawnisha Hector",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:1204928"
+  },
+  {
+    "id": 12060,
+    "name": "Mandy Mangru",
+    "country": "West Indies Women",
+    "role": "WK",
+    "squad_number": 12,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:907733"
+  },
+  {
+    "id": 12061,
+    "name": "Karishma Ramharack",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:769517"
+  },
+  {
+    "id": 12062,
+    "name": "Stafanie Taylor",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WOWES2",
+    "efppm": 45.0,
+    "pid": "ci:355359"
+  },
+  {
+    "id": 12063,
+    "name": "Zaida James",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "WOWES2",
+    "efppm": 50.0,
+    "pid": "ci:1268281"
+  },
+  {
+    "id": 12064,
+    "name": "Fatima Sana",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1144886"
+  },
+  {
+    "id": 12065,
+    "name": "Ayesha Zafar",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:915489"
+  },
+  {
+    "id": 12066,
+    "name": "Gull Feroza",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1144870"
+  },
+  {
+    "id": 12067,
+    "name": "Momina Riasat",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1523186"
+  },
+  {
+    "id": 12068,
+    "name": "Muneeba Ali",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:941795"
+  },
+  {
+    "id": 12069,
+    "name": "Najiha Alvi",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1204957"
+  },
+  {
+    "id": 12070,
+    "name": "Nashra Sandhu",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:941803"
+  },
+  {
+    "id": 12071,
+    "name": "Sadaf Shamas",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1315572"
+  },
+  {
+    "id": 12072,
+    "name": "Shawaal Zulfiqar",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1352113"
+  },
+  {
+    "id": 12073,
+    "name": "Sidra Amin",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "uncapped:sidra-amin"
+  },
+  {
+    "id": 12074,
+    "name": "Syeda Aroob Shah",
+    "country": "Pakistan Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WOPAK",
+    "efppm": 50.0,
+    "pid": "ci:1204960"
+  },
+  {
+    "id": 12075,
+    "name": "Tasmia Rubab",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1405003"
+  },
+  {
+    "id": 12076,
+    "name": "Tuba Hassan",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1204959"
+  },
+  {
+    "id": 12077,
+    "name": "Umm-e-Hani",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:1341174"
+  },
+  {
+    "id": 12078,
+    "name": "Waheeda Akhtar",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "WOPAK",
+    "efppm": 45.0,
+    "pid": "ci:941809"
+  },
+  {
+    "id": 12079,
+    "name": "Hayley Matthews",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:474308"
+  },
+  {
+    "id": 12080,
+    "name": "Chinelle Henry",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 2,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:474190"
+  },
+  {
+    "id": 12081,
+    "name": "Aaliyah Alleyne",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:661441"
+  },
+  {
+    "id": 12082,
+    "name": "Eboni Brathwaite",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:1526007"
+  },
+  {
+    "id": 12083,
+    "name": "Shemaine Campbelle",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:424631"
+  },
+  {
+    "id": 12084,
+    "name": "Jahzara Claxton",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 6,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:1352172"
+  },
+  {
+    "id": 12085,
+    "name": "Deandra Dottin",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:355349"
+  },
+  {
+    "id": 12086,
+    "name": "Afy Fletcher",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:355351"
+  },
+  {
+    "id": 12087,
+    "name": "Jannillea Glasgow",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:1268602"
+  },
+  {
+    "id": 12088,
+    "name": "Realeanna Grimmond",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:1352170"
+  },
+  {
+    "id": 12089,
+    "name": "Shawnisha Hector",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:1204928"
+  },
+  {
+    "id": 12090,
+    "name": "Mandy Mangru",
+    "country": "West Indies Women",
+    "role": "WK",
+    "squad_number": 12,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:907733"
+  },
+  {
+    "id": 12091,
+    "name": "Karishma Ramharack",
+    "country": "West Indies Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:769517"
+  },
+  {
+    "id": 12092,
+    "name": "Stafanie Taylor",
+    "country": "West Indies Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WTWES2",
+    "efppm": 45.0,
+    "pid": "ci:355359"
+  },
+  {
+    "id": 12093,
+    "name": "Zaida James",
+    "country": "West Indies Women",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "WTWES2",
+    "efppm": 50.0,
+    "pid": "ci:1268281"
+  },
+  {
+    "id": 12094,
+    "name": "Fatima Sana",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1144886"
+  },
+  {
+    "id": 12095,
+    "name": "Ayesha Zafar",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:915489"
+  },
+  {
+    "id": 12096,
+    "name": "Gull Feroza",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1144870"
+  },
+  {
+    "id": 12097,
+    "name": "Momina Riasat",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1523186"
+  },
+  {
+    "id": 12098,
+    "name": "Muneeba Ali",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:941795"
+  },
+  {
+    "id": 12099,
+    "name": "Najiha Alvi",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1204957"
+  },
+  {
+    "id": 12100,
+    "name": "Nashra Sandhu",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:941803"
+  },
+  {
+    "id": 12101,
+    "name": "Sadaf Shamas",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1315572"
+  },
+  {
+    "id": 12102,
+    "name": "Shawaal Zulfiqar",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1352113"
+  },
+  {
+    "id": 12103,
+    "name": "Sidra Amin",
+    "country": "Pakistan Women",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "uncapped:sidra-amin"
+  },
+  {
+    "id": 12104,
+    "name": "Syeda Aroob Shah",
+    "country": "Pakistan Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WTPAK",
+    "efppm": 50.0,
+    "pid": "ci:1204960"
+  },
+  {
+    "id": 12105,
+    "name": "Tasmia Rubab",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1405003"
+  },
+  {
+    "id": 12106,
+    "name": "Tuba Hassan",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1204959"
+  },
+  {
+    "id": 12107,
+    "name": "Umm-e-Hani",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:1341174"
+  },
+  {
+    "id": 12108,
+    "name": "Waheeda Akhtar",
+    "country": "Pakistan Women",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "WTPAK",
+    "efppm": 45.0,
+    "pid": "ci:941809"
   }
 ]

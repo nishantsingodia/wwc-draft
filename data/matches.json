@@ -4422,5 +4422,71 @@
     "date": "2026-12-21T09:45:00+05:30",
     "format": "ODI",
     "tour": "icc-cricket-world-cup-qualifier-play-off-2026"
+  },
+  {
+    "matchNum": 437,
+    "key": "AUTO_W_WES_PAK_ODI1_Dec15",
+    "gender": "W",
+    "team1": "WOWES2",
+    "team2": "WOPAK",
+    "label": "1st ODI: WES v PAK",
+    "date": "2026-12-15T23:30:00+05:30",
+    "format": "ODI",
+    "tour": "pakistan-women-tour-of-west-indies-2026-odi"
+  },
+  {
+    "matchNum": 438,
+    "key": "AUTO_W_WES_PAK_ODI2_Dec17",
+    "gender": "W",
+    "team1": "WOWES2",
+    "team2": "WOPAK",
+    "label": "2nd ODI: WES v PAK",
+    "date": "2026-12-17T23:30:00+05:30",
+    "format": "ODI",
+    "tour": "pakistan-women-tour-of-west-indies-2026-odi"
+  },
+  {
+    "matchNum": 439,
+    "key": "AUTO_W_WES_PAK_ODI3_Dec20",
+    "gender": "W",
+    "team1": "WOWES2",
+    "team2": "WOPAK",
+    "label": "3rd ODI: WES v PAK",
+    "date": "2026-12-20T23:30:00+05:30",
+    "format": "ODI",
+    "tour": "pakistan-women-tour-of-west-indies-2026-odi"
+  },
+  {
+    "matchNum": 440,
+    "key": "AUTO_W_WES_PAK_T20I1_Dec08",
+    "gender": "W",
+    "team1": "WTWES2",
+    "team2": "WTPAK",
+    "label": "1st T20I: WES v PAK",
+    "date": "2026-12-09T04:00:00+05:30",
+    "format": "T20",
+    "tour": "pakistan-women-tour-of-west-indies-2026-t20i"
+  },
+  {
+    "matchNum": 441,
+    "key": "AUTO_W_WES_PAK_T20I2_Dec10",
+    "gender": "W",
+    "team1": "WTWES2",
+    "team2": "WTPAK",
+    "label": "2nd T20I: WES v PAK",
+    "date": "2026-12-11T04:00:00+05:30",
+    "format": "T20",
+    "tour": "pakistan-women-tour-of-west-indies-2026-t20i"
+  },
+  {
+    "matchNum": 442,
+    "key": "AUTO_W_WES_PAK_T20I3_Dec12",
+    "gender": "W",
+    "team1": "WTWES2",
+    "team2": "WTPAK",
+    "label": "3rd T20I: WES v PAK",
+    "date": "2026-12-13T04:00:00+05:30",
+    "format": "T20",
+    "tour": "pakistan-women-tour-of-west-indies-2026-t20i"
   }
 ]
