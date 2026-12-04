@@ -22292,5 +22292,585 @@
     "team_code": "WTPAK",
     "efppm": 45.0,
     "pid": "ci:941809"
+  },
+  {
+    "id": 12109,
+    "name": "Melie Kerr",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "WONEW",
+    "efppm": 50.0,
+    "pid": "ci:803971"
+  },
+  {
+    "id": 12110,
+    "name": "Rosemary Mair",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:701751"
+  },
+  {
+    "id": 12111,
+    "name": "Maddy Green",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:438265"
+  },
+  {
+    "id": 12112,
+    "name": "Brooke Halliday",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 4,
+    "team_code": "WONEW",
+    "efppm": 50.0,
+    "pid": "ci:594654"
+  },
+  {
+    "id": 12113,
+    "name": "Polly Inglis",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:592594"
+  },
+  {
+    "id": 12114,
+    "name": "Bella James",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "uncapped:bella-james"
+  },
+  {
+    "id": 12115,
+    "name": "Jess Kerr",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:1068933"
+  },
+  {
+    "id": 12116,
+    "name": "Kayley Knight",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:1239673"
+  },
+  {
+    "id": 12117,
+    "name": "Emma McLeod",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "WONEW",
+    "efppm": 50.0,
+    "pid": "ci:1351920"
+  },
+  {
+    "id": 12118,
+    "name": "Nensi Patel",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "WONEW",
+    "efppm": 50.0,
+    "pid": "ci:1068284"
+  },
+  {
+    "id": 12119,
+    "name": "Georgia Plimmer",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:1208951"
+  },
+  {
+    "id": 12120,
+    "name": "Hannah Rowe",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:543550"
+  },
+  {
+    "id": 12121,
+    "name": "Izzy Sharp",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "WONEW",
+    "efppm": 45.0,
+    "pid": "ci:1294098"
+  },
+  {
+    "id": 12122,
+    "name": "Nigar Sultana",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:924177"
+  },
+  {
+    "id": 12123,
+    "name": "Nahida Akter",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:924183"
+  },
+  {
+    "id": 12124,
+    "name": "Afia Ashima",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "uncapped:afia-ashima"
+  },
+  {
+    "id": 12125,
+    "name": "Dilara Akter",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1346729"
+  },
+  {
+    "id": 12126,
+    "name": "Disha Biswas",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WOBAN2",
+    "efppm": 50.0,
+    "pid": "uncapped:disha-biswas"
+  },
+  {
+    "id": 12127,
+    "name": "Habiba Islam",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1429513"
+  },
+  {
+    "id": 12128,
+    "name": "Jannatul Ferdus",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1051219"
+  },
+  {
+    "id": 12129,
+    "name": "Juairiya Ferdous",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1352221"
+  },
+  {
+    "id": 12130,
+    "name": "Sobhana Mostary",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1145089"
+  },
+  {
+    "id": 12131,
+    "name": "Murshida Khatun",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1080264"
+  },
+  {
+    "id": 12132,
+    "name": "Rabeya Khan",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WOBAN2",
+    "efppm": 50.0,
+    "pid": "ci:1204964"
+  },
+  {
+    "id": 12133,
+    "name": "Shathi Rani",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1380052"
+  },
+  {
+    "id": 12134,
+    "name": "Ritu Moni",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "WOBAN2",
+    "efppm": 50.0,
+    "pid": "ci:478808"
+  },
+  {
+    "id": 12135,
+    "name": "Sharmin Akhter",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:535868"
+  },
+  {
+    "id": 12136,
+    "name": "Shorna Akter",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "WOBAN2",
+    "efppm": 50.0,
+    "pid": "ci:1352206"
+  },
+  {
+    "id": 12137,
+    "name": "Sumaiya Akther",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "WOBAN2",
+    "efppm": 45.0,
+    "pid": "ci:1352210"
+  },
+  {
+    "id": 12138,
+    "name": "Melie Kerr",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "WTNEW2",
+    "efppm": 50.0,
+    "pid": "ci:803971"
+  },
+  {
+    "id": 12139,
+    "name": "Rosemary Mair",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:701751"
+  },
+  {
+    "id": 12140,
+    "name": "Flora Devonshire",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 3,
+    "team_code": "WTNEW2",
+    "efppm": 50.0,
+    "pid": "ci:1346697"
+  },
+  {
+    "id": 12141,
+    "name": "Maddy Green",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:438265"
+  },
+  {
+    "id": 12142,
+    "name": "Brooke Halliday",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WTNEW2",
+    "efppm": 50.0,
+    "pid": "ci:594654"
+  },
+  {
+    "id": 12143,
+    "name": "Bree Illing",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:1251598"
+  },
+  {
+    "id": 12144,
+    "name": "Polly Inglis",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:592594"
+  },
+  {
+    "id": 12145,
+    "name": "Bella James",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "uncapped:bella-james"
+  },
+  {
+    "id": 12146,
+    "name": "Jess Kerr",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:1068933"
+  },
+  {
+    "id": 12147,
+    "name": "Nensi Patel",
+    "country": "New Zealand Women",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "WTNEW2",
+    "efppm": 50.0,
+    "pid": "ci:1068284"
+  },
+  {
+    "id": 12148,
+    "name": "Georgia Plimmer",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:1208951"
+  },
+  {
+    "id": 12149,
+    "name": "Hannah Rowe",
+    "country": "New Zealand Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:543550"
+  },
+  {
+    "id": 12150,
+    "name": "Izzy Sharp",
+    "country": "New Zealand Women",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "WTNEW2",
+    "efppm": 45.0,
+    "pid": "ci:1294098"
+  },
+  {
+    "id": 12151,
+    "name": "Nahida Akter",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:924183"
+  },
+  {
+    "id": 12152,
+    "name": "Sobhana Mostary",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1145089"
+  },
+  {
+    "id": 12153,
+    "name": "Afia Ashima",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "uncapped:afia-ashima"
+  },
+  {
+    "id": 12154,
+    "name": "Dilara Akter",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1346729"
+  },
+  {
+    "id": 12155,
+    "name": "Disha Biswas",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WTBAN",
+    "efppm": 50.0,
+    "pid": "uncapped:disha-biswas"
+  },
+  {
+    "id": 12156,
+    "name": "Habiba Islam",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1429513"
+  },
+  {
+    "id": 12157,
+    "name": "Jannatul Ferdus",
+    "country": "Bangladesh Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1051219"
+  },
+  {
+    "id": 12158,
+    "name": "Juairiya Ferdous",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1352221"
+  },
+  {
+    "id": 12159,
+    "name": "Murshida Khatun",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1080264"
+  },
+  {
+    "id": 12160,
+    "name": "Nigar Sultana",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:924177"
+  },
+  {
+    "id": 12161,
+    "name": "Rabeya Khan",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WTBAN",
+    "efppm": 50.0,
+    "pid": "ci:1204964"
+  },
+  {
+    "id": 12162,
+    "name": "Shathi Rani",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1380052"
+  },
+  {
+    "id": 12163,
+    "name": "Ritu Moni",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "WTBAN",
+    "efppm": 50.0,
+    "pid": "ci:478808"
+  },
+  {
+    "id": 12164,
+    "name": "Sharmin Akhter",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:535868"
+  },
+  {
+    "id": 12165,
+    "name": "Shorna Akter",
+    "country": "Bangladesh Women",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "WTBAN",
+    "efppm": 50.0,
+    "pid": "ci:1352206"
+  },
+  {
+    "id": 12166,
+    "name": "Sumaiya Akther",
+    "country": "Bangladesh Women",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "WTBAN",
+    "efppm": 45.0,
+    "pid": "ci:1352210"
   }
 ]

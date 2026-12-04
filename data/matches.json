@@ -4488,5 +4488,71 @@
     "date": "2026-12-13T04:00:00+05:30",
     "format": "T20",
     "tour": "pakistan-women-tour-of-west-indies-2026-t20i"
+  },
+  {
+    "matchNum": 443,
+    "key": "AUTO_W_NEW_BAN_ODI1_Dec17",
+    "gender": "W",
+    "team1": "WONEW",
+    "team2": "WOBAN2",
+    "label": "1st ODI: NEW v BAN",
+    "date": "2026-12-18T03:30:00+05:30",
+    "format": "ODI",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-odi"
+  },
+  {
+    "matchNum": 444,
+    "key": "AUTO_W_NEW_BAN_ODI2_Dec20",
+    "gender": "W",
+    "team1": "WONEW",
+    "team2": "WOBAN2",
+    "label": "2nd ODI: NEW v BAN",
+    "date": "2026-12-21T03:30:00+05:30",
+    "format": "ODI",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-odi"
+  },
+  {
+    "matchNum": 445,
+    "key": "AUTO_W_NEW_BAN_ODI3_Dec22",
+    "gender": "W",
+    "team1": "WONEW",
+    "team2": "WOBAN2",
+    "label": "3rd ODI: NEW v BAN",
+    "date": "2026-12-23T03:30:00+05:30",
+    "format": "ODI",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-odi"
+  },
+  {
+    "matchNum": 446,
+    "key": "AUTO_W_NEW_BAN_T20I1_Dec10",
+    "gender": "W",
+    "team1": "WTNEW2",
+    "team2": "WTBAN",
+    "label": "1st T20I: NEW v BAN",
+    "date": "2026-12-10T08:30:00+05:30",
+    "format": "T20",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-t20i"
+  },
+  {
+    "matchNum": 447,
+    "key": "AUTO_W_NEW_BAN_T20I2_Dec12",
+    "gender": "W",
+    "team1": "WTNEW2",
+    "team2": "WTBAN",
+    "label": "2nd T20I: NEW v BAN",
+    "date": "2026-12-12T05:30:00+05:30",
+    "format": "T20",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-t20i"
+  },
+  {
+    "matchNum": 448,
+    "key": "AUTO_W_NEW_BAN_T20I3_Dec15",
+    "gender": "W",
+    "team1": "WTNEW2",
+    "team2": "WTBAN",
+    "label": "3rd T20I: NEW v BAN",
+    "date": "2026-12-15T08:30:00+05:30",
+    "format": "T20",
+    "tour": "bangladesh-women-tour-of-new-zealand-2026-t20i"
   }
 ]

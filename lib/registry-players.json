@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1187,
+ "count": 1193,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -1129,7 +1129,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1208951",
    "cricsheet_id": "575494db",
@@ -1166,7 +1168,9 @@
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "803971",
    "cricsheet_id": "7673c908",
@@ -1205,7 +1209,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "594654",
    "cricsheet_id": "efb6cb2a",
@@ -1225,7 +1231,9 @@
     "Women's T20 WC 2026",
     "Women's Caribbean Premier League 2026",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "438265",
    "cricsheet_id": "865eae1f",
@@ -1243,7 +1251,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1294098",
    "cricsheet_id": "4de0779a",
@@ -1277,7 +1287,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1068933",
    "cricsheet_id": "9af58032",
@@ -1295,7 +1307,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "Women's Caribbean Premier League 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "701751",
    "cricsheet_id": "d5eb8b84",
@@ -1312,7 +1326,8 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1251598",
    "cricsheet_id": "80a0cd77",
@@ -1328,7 +1343,8 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1346697",
    "cricsheet_id": "c8b0b64c",
@@ -1344,7 +1360,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "592594",
    "cricsheet_id": "e4a71d18",
@@ -1361,7 +1379,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1068284",
    "cricsheet_id": "d945db3e",
@@ -2194,7 +2214,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1346729",
    "cricsheet_id": "f2670a3d",
@@ -2208,7 +2230,9 @@
     "juairiya ferdous"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1352221",
    "cricsheet_id": "e6f05a84",
@@ -2224,7 +2248,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1145089",
    "cricsheet_id": "94de63bf",
@@ -2240,7 +2266,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "924177",
    "cricsheet_id": "3827f6a2",
@@ -2257,7 +2285,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "535868",
    "cricsheet_id": "84fdd3cf",
@@ -2273,7 +2303,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "478808",
    "cricsheet_id": "ad3940a5",
@@ -2288,7 +2320,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "924183",
    "cricsheet_id": "66078174",
@@ -2303,7 +2337,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1204964",
    "cricsheet_id": "aaf037b1",
@@ -5590,7 +5626,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "cricinfo_id": "1352206",
    "cricsheet_id": "89895ae1",
@@ -16302,7 +16340,9 @@
     "disha biswas"
    ],
    "tours": [
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "display": "Disha Biswas",
    "draft_id": 11346,
@@ -16327,7 +16367,9 @@
     "habiba islam"
    ],
    "tours": [
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "display": "Habiba Islam",
    "cricinfo_id": "1429513",
@@ -16341,7 +16383,9 @@
     "murshida khatun"
    ],
    "tours": [
-    "Bangladesh Women tour of Australia 2026 (ODI)"
+    "Bangladesh Women tour of Australia 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "display": "Murshida Khatun",
    "cricinfo_id": "1080264",
@@ -16544,7 +16588,9 @@
     "bella james"
    ],
    "tours": [
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "display": "Bella James",
    "draft_id": 11502,
@@ -16569,7 +16615,9 @@
     "hannah rowe"
    ],
    "tours": [
-    "New Zealand Women tour of Australia 2026 (T20I)"
+    "New Zealand Women tour of Australia 2026 (T20I)",
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
    ],
    "display": "Hannah Rowe",
    "cricinfo_id": "543550",
@@ -19411,6 +19459,91 @@
    "cricsheet_id": "792d0178",
    "espn_id": "941809",
    "draft_id": 12078,
+   "auction_id": null
+  },
+  "ci:1239673": {
+   "aliases": [
+    "kayley knight"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)"
+   ],
+   "display": "Kayley Knight",
+   "cricinfo_id": "1239673",
+   "cricsheet_id": "4291f081",
+   "espn_id": "1239673",
+   "draft_id": 12116,
+   "auction_id": null
+  },
+  "ci:1351920": {
+   "aliases": [
+    "emma mcleod"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)"
+   ],
+   "display": "Emma McLeod",
+   "cricinfo_id": "1351920",
+   "cricsheet_id": "1f1ee021",
+   "espn_id": "1351920",
+   "draft_id": 12117,
+   "auction_id": null
+  },
+  "uncapped:afia-ashima": {
+   "aliases": [
+    "afia ashima"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
+   ],
+   "display": "Afia Ashima",
+   "draft_id": 12124,
+   "auction_id": null
+  },
+  "ci:1051219": {
+   "aliases": [
+    "jannatul ferdus"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
+   ],
+   "display": "Jannatul Ferdus",
+   "cricinfo_id": "1051219",
+   "cricsheet_id": "fa948618",
+   "espn_id": "1051219",
+   "draft_id": 12128,
+   "auction_id": null
+  },
+  "ci:1380052": {
+   "aliases": [
+    "shathi rani"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
+   ],
+   "display": "Shathi Rani",
+   "cricinfo_id": "1380052",
+   "cricsheet_id": "b3f7066c",
+   "espn_id": "1380052",
+   "draft_id": 12133,
+   "auction_id": null
+  },
+  "ci:1352210": {
+   "aliases": [
+    "sumaiya akther"
+   ],
+   "tours": [
+    "Bangladesh Women tour of New Zealand 2026 (ODI)",
+    "Bangladesh Women tour of New Zealand 2026 (T20I)"
+   ],
+   "display": "Sumaiya Akther",
+   "cricinfo_id": "1352210",
+   "cricsheet_id": "469eb822",
+   "espn_id": "1352210",
+   "draft_id": 12137,
    "auction_id": null
   }
  }

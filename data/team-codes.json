@@ -554,5 +554,21 @@
   "WTPAK": {
     "flag": "🏏",
     "name": "Pakistan Women"
+  },
+  "WONEW": {
+    "flag": "🏏",
+    "name": "New Zealand Women"
+  },
+  "WOBAN2": {
+    "flag": "🏏",
+    "name": "Bangladesh Women"
+  },
+  "WTNEW2": {
+    "flag": "🏏",
+    "name": "New Zealand Women"
+  },
+  "WTBAN": {
+    "flag": "🏏",
+    "name": "Bangladesh Women"
   }
 }
