@@ -22872,5 +22872,605 @@
     "team_code": "WTBAN",
     "efppm": 45.0,
     "pid": "ci:1352210"
+  },
+  {
+    "id": 12167,
+    "name": "Shubman Gill",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:1070173"
+  },
+  {
+    "id": 12168,
+    "name": "KL Rahul",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:422108"
+  },
+  {
+    "id": 12169,
+    "name": "Arshdeep Singh",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:1125976"
+  },
+  {
+    "id": 12170,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:625383"
+  },
+  {
+    "id": 12171,
+    "name": "Ruturaj Gaikwad",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:1060380"
+  },
+  {
+    "id": 12172,
+    "name": "Gurnoor Brar",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:1287033"
+  },
+  {
+    "id": 12173,
+    "name": "Ishan Kishan",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:720471"
+  },
+  {
+    "id": 12174,
+    "name": "Shreyas Iyer",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:642519"
+  },
+  {
+    "id": 12175,
+    "name": "Ravindra Jadeja",
+    "country": "India",
+    "role": "AR",
+    "squad_number": 9,
+    "team_code": "MOIND3",
+    "efppm": 50.0,
+    "pid": "ci:234675"
+  },
+  {
+    "id": 12176,
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:253802"
+  },
+  {
+    "id": 12177,
+    "name": "Kuldeep Yadav",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:559235"
+  },
+  {
+    "id": 12178,
+    "name": "Mohammed Siraj",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:940973"
+  },
+  {
+    "id": 12179,
+    "name": "Nitish Kumar Reddy",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:1175496"
+  },
+  {
+    "id": 12180,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:34102"
+  },
+  {
+    "id": 12181,
+    "name": "Washington Sundar",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MOIND3",
+    "efppm": 45.0,
+    "pid": "ci:719715"
+  },
+  {
+    "id": 12182,
+    "name": "Kusal Mendis",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:629074"
+  },
+  {
+    "id": 12183,
+    "name": "Pathum Nissanka",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1028655"
+  },
+  {
+    "id": 12184,
+    "name": "Dushmantha Chameera",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:552152"
+  },
+  {
+    "id": 12185,
+    "name": "Sonal Dinusha",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1153148"
+  },
+  {
+    "id": 12186,
+    "name": "Asitha Fernando",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:786925"
+  },
+  {
+    "id": 12187,
+    "name": "Avishka Fernando",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:784369"
+  },
+  {
+    "id": 12188,
+    "name": "Wanindu Hasaranga",
+    "country": "Sri Lanka",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "MOSRI2",
+    "efppm": 50.0,
+    "pid": "ci:784379"
+  },
+  {
+    "id": 12189,
+    "name": "Janith Liyanage",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:681681"
+  },
+  {
+    "id": 12190,
+    "name": "Dilshan Madushanka",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:793007"
+  },
+  {
+    "id": 12191,
+    "name": "Eshan Malinga",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1306214"
+  },
+  {
+    "id": 12192,
+    "name": "Kamindu Mendis",
+    "country": "Sri Lanka",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "MOSRI2",
+    "efppm": 50.0,
+    "pid": "ci:784373"
+  },
+  {
+    "id": 12193,
+    "name": "Pavan Rathnayake",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1171180"
+  },
+  {
+    "id": 12194,
+    "name": "Dasun Shanaka",
+    "country": "Sri Lanka",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "MOSRI2",
+    "efppm": 50.0,
+    "pid": "ci:437316"
+  },
+  {
+    "id": 12195,
+    "name": "Maheesh Theekshana",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1138316"
+  },
+  {
+    "id": 12196,
+    "name": "Dunith Wellalage",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MOSRI2",
+    "efppm": 45.0,
+    "pid": "ci:1152427"
+  },
+  {
+    "id": 12197,
+    "name": "Shreyas Iyer",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:642519"
+  },
+  {
+    "id": 12198,
+    "name": "Tilak Varma",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1170265"
+  },
+  {
+    "id": 12199,
+    "name": "Abhishek Sharma",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1070183"
+  },
+  {
+    "id": 12200,
+    "name": "Arshdeep Singh",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1125976"
+  },
+  {
+    "id": 12201,
+    "name": "Shivam Dube",
+    "country": "India",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "MTIND5",
+    "efppm": 50.0,
+    "pid": "ci:714451"
+  },
+  {
+    "id": 12202,
+    "name": "Gurnoor Brar",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1287033"
+  },
+  {
+    "id": 12203,
+    "name": "Ishan Kishan",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:720471"
+  },
+  {
+    "id": 12204,
+    "name": "Mohammed Siraj",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:940973"
+  },
+  {
+    "id": 12205,
+    "name": "Naman Dhir",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1287032"
+  },
+  {
+    "id": 12206,
+    "name": "Axar Patel",
+    "country": "India",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "MTIND5",
+    "efppm": 50.0,
+    "pid": "ci:554691"
+  },
+  {
+    "id": 12207,
+    "name": "Prabhsimran Singh",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1161024"
+  },
+  {
+    "id": 12208,
+    "name": "Prince Yadav",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1350768"
+  },
+  {
+    "id": 12209,
+    "name": "Shahbaz Ahmed",
+    "country": "India",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "MTIND5",
+    "efppm": 50.0,
+    "pid": "ci:1159711"
+  },
+  {
+    "id": 12210,
+    "name": "Vaibhav Sooryavanshi",
+    "country": "India",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1408688"
+  },
+  {
+    "id": 12211,
+    "name": "Varun Chakravarthy",
+    "country": "India",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MTIND5",
+    "efppm": 45.0,
+    "pid": "ci:1108375"
+  },
+  {
+    "id": 12212,
+    "name": "Kusal Mendis",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:629074"
+  },
+  {
+    "id": 12213,
+    "name": "Dushmantha Chameera",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:552152"
+  },
+  {
+    "id": 12214,
+    "name": "Binura Fernando",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:629080"
+  },
+  {
+    "id": 12215,
+    "name": "Lahiru Udara",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:704693"
+  },
+  {
+    "id": 12216,
+    "name": "Janith Liyanage",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:681681"
+  },
+  {
+    "id": 12217,
+    "name": "Eshan Malinga",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:1306214"
+  },
+  {
+    "id": 12218,
+    "name": "Kamindu Mendis",
+    "country": "Sri Lanka",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "MTSRI4",
+    "efppm": 50.0,
+    "pid": "ci:784373"
+  },
+  {
+    "id": 12219,
+    "name": "Pathum Nissanka",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:1028655"
+  },
+  {
+    "id": 12220,
+    "name": "Tharindu Ratnayake",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:950405"
+  },
+  {
+    "id": 12221,
+    "name": "Dasun Shanaka",
+    "country": "Sri Lanka",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "MTSRI4",
+    "efppm": 50.0,
+    "pid": "ci:437316"
+  },
+  {
+    "id": 12222,
+    "name": "Sineth Jayawardena",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "uncapped:sineth-jayawardena"
+  },
+  {
+    "id": 12223,
+    "name": "Maheesh Theekshana",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:1138316"
+  },
+  {
+    "id": 12224,
+    "name": "Nuwan Thushara",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:955235"
+  },
+  {
+    "id": 12225,
+    "name": "Vijayakanth Viyaskanth",
+    "country": "Sri Lanka",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:1153149"
+  },
+  {
+    "id": 12226,
+    "name": "Chamindu Wickramasinghe",
+    "country": "Sri Lanka",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MTSRI4",
+    "efppm": 45.0,
+    "pid": "ci:1186658"
   }
 ]

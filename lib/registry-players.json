@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1193,
+ "count": 1195,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -5053,7 +5053,9 @@
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
     "Sri Lanka tour of Pakistan 2026 (T20I)",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "437316",
    "cricsheet_id": "3ff033bb",
@@ -5690,7 +5692,8 @@
     "India tour of Zimbabwe 2026 (T20I)",
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1070183",
    "cricsheet_id": "f29185a1",
@@ -5734,7 +5737,9 @@
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "720471",
    "cricsheet_id": "752f7486",
@@ -5755,7 +5760,9 @@
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "642519",
    "cricsheet_id": "85ec8e33",
@@ -5774,7 +5781,8 @@
     "India tour of Zimbabwe 2026 (T20I)",
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1170265",
    "cricsheet_id": "b0482a1d",
@@ -5790,7 +5798,8 @@
    "tours": [
     "India tour of Ireland 2026 (Men T20I)",
     "India tour of England 2026 (Men T20I)",
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "719715",
    "cricsheet_id": "f19ccfad",
@@ -5810,7 +5819,8 @@
     "India tour of Zimbabwe 2026 (T20I)",
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "714451",
    "cricsheet_id": "a4e37e47",
@@ -5830,7 +5840,8 @@
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "554691",
    "cricsheet_id": "2e171977",
@@ -5849,7 +5860,9 @@
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1125976",
    "cricsheet_id": "244048f6",
@@ -5883,7 +5896,8 @@
     "India tour of England 2026 (Men T20I)",
     "India tour of Zimbabwe 2026 (T20I)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1350768",
    "cricsheet_id": "80b2fb19",
@@ -5902,7 +5916,8 @@
     "India tour of Zimbabwe 2026 (T20I)",
     "Asian Games 2026",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1408688",
    "cricsheet_id": "470f446b",
@@ -6225,7 +6240,8 @@
    ],
    "tours": [
     "India tour of England 2026 (Men T20I)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1108375",
    "cricsheet_id": "5b7ab5a9",
@@ -7207,7 +7223,8 @@
     "wia fernando"
    ],
    "tours": [
-    "Lanka Premier League 2026"
+    "Lanka Premier League 2026",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "784369",
    "cricsheet_id": "9550470d",
@@ -7299,7 +7316,8 @@
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "1152427",
    "cricsheet_id": "736123bb",
@@ -7317,7 +7335,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1186658",
    "cricsheet_id": "a5c48ed1",
@@ -7386,7 +7405,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "793007",
    "cricsheet_id": "de7d833e",
@@ -7562,7 +7582,9 @@
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "629074",
    "cricsheet_id": "5d1e7582",
@@ -7598,7 +7620,9 @@
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "784373",
    "cricsheet_id": "08548b13",
@@ -7636,7 +7660,9 @@
    "tours": [
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "681681",
    "cricsheet_id": "84212ffb",
@@ -7745,7 +7771,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Asian Games 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "629080",
    "cricsheet_id": "dabbd0ae",
@@ -7959,7 +7986,8 @@
     "Lanka Premier League 2026",
     "Caribbean Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "784379",
    "cricsheet_id": "a97c8ec2",
@@ -8070,7 +8098,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "786925",
    "cricsheet_id": "de3d549a",
@@ -8107,7 +8136,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Asian Games 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "955235",
    "cricsheet_id": "ee1b6c27",
@@ -8162,7 +8192,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "704693",
    "cricsheet_id": "07b6c3c1",
@@ -8390,7 +8421,9 @@
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1306214",
    "cricsheet_id": "5750bcb4",
@@ -8409,7 +8442,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Asian Games 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1153149",
    "cricsheet_id": "03a83c50",
@@ -8536,7 +8570,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "950405",
    "cricsheet_id": "4eb02f2e",
@@ -8644,7 +8679,8 @@
    "tours": [
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "cricinfo_id": "1171180",
    "cricsheet_id": "c1fdfb46",
@@ -8717,7 +8753,9 @@
     "Caribbean Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1138316",
    "cricsheet_id": "f24c6701",
@@ -8753,7 +8791,9 @@
     "Lanka Premier League 2026",
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "552152",
    "cricsheet_id": "327b58d3",
@@ -11879,7 +11919,8 @@
     "prabhsimran singh"
    ],
    "tours": [
-    "India tour of Zimbabwe 2026 (T20I)"
+    "India tour of Zimbabwe 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "cricinfo_id": "1161024",
    "cricsheet_id": "9418198b",
@@ -15197,7 +15238,9 @@
    ],
    "tours": [
     "Sri Lanka tour of England 2026 (ODI)",
-    "Sri Lanka tour of England 2026 (T20I)"
+    "Sri Lanka tour of England 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "display": "Pathum Nissanka",
    "cricinfo_id": "1028655",
@@ -15549,7 +15592,8 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Shubman Gill",
    "cricinfo_id": "1070173",
@@ -15565,7 +15609,8 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "KL Rahul",
    "cricinfo_id": "422108",
@@ -15593,7 +15638,8 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Ruturaj Gaikwad",
    "cricinfo_id": "1060380",
@@ -15609,7 +15655,9 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "display": "Gurnoor Brar",
    "cricinfo_id": "1287033",
@@ -15624,7 +15672,8 @@
    ],
    "tours": [
     "West Indies tour of India 2026 (ODI)",
-    "West Indies tour of India 2026 (T20I)"
+    "West Indies tour of India 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Ravindra Jadeja",
    "cricinfo_id": "234675",
@@ -15671,7 +15720,8 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Virat Kohli",
    "cricinfo_id": "253802",
@@ -15688,7 +15738,8 @@
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Kuldeep Yadav",
    "cricinfo_id": "559235",
@@ -15704,7 +15755,9 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "display": "Mohammed Siraj",
    "cricinfo_id": "940973",
@@ -15721,7 +15774,8 @@
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "display": "Naman Dhir",
    "cricinfo_id": "1287032",
@@ -15738,7 +15792,8 @@
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Nitish Kumar Reddy",
    "cricinfo_id": "1175496",
@@ -15755,7 +15810,8 @@
    "tours": [
     "West Indies tour of India 2026 (ODI)",
     "West Indies tour of India 2026 (T20I)",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Rohit Sharma",
    "cricinfo_id": "34102",
@@ -16238,7 +16294,8 @@
     "jj bumrah"
    ],
    "tours": [
-    "Asian Games 2026"
+    "Asian Games 2026",
+    "Sri Lanka tour of India 2026 (ODI)"
    ],
    "display": "Jasprit Bumrah",
    "cricinfo_id": "625383",
@@ -16289,7 +16346,8 @@
    ],
    "tours": [
     "Asian Games 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)"
+    "Sri Lanka tour of Pakistan 2026 (T20I)",
+    "Sri Lanka tour of India 2026 (T20I)"
    ],
    "display": "Sineth Jayawardena",
    "draft_id": 11314,
@@ -19544,6 +19602,36 @@
    "cricsheet_id": "469eb822",
    "espn_id": "1352210",
    "draft_id": 12137,
+   "auction_id": null
+  },
+  "ci:1153148": {
+   "aliases": [
+    "sonal dinusha"
+   ],
+   "tours": [
+    "Sri Lanka tour of India 2026 (ODI)"
+   ],
+   "display": "Sonal Dinusha",
+   "cricinfo_id": "1153148",
+   "cricsheet_id": "4bbfddd5",
+   "espn_id": "1153148",
+   "draft_id": 12185,
+   "auction_id": null,
+   "cricbuzz_id": "13930",
+   "cricbuzz_tier": 2
+  },
+  "ci:1159711": {
+   "aliases": [
+    "shahbaz ahmed"
+   ],
+   "tours": [
+    "Sri Lanka tour of India 2026 (T20I)"
+   ],
+   "display": "Shahbaz Ahmed",
+   "cricinfo_id": "1159711",
+   "cricsheet_id": "f9e6e7ef",
+   "espn_id": "1159711",
+   "draft_id": 12209,
    "auction_id": null
   }
  }

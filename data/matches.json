@@ -4554,5 +4554,71 @@
     "date": "2026-12-15T08:30:00+05:30",
     "format": "T20",
     "tour": "bangladesh-women-tour-of-new-zealand-2026-t20i"
+  },
+  {
+    "matchNum": 449,
+    "key": "AUTO_M_IND_SRI_ODI1_Dec13",
+    "gender": "M",
+    "team1": "MOIND3",
+    "team2": "MOSRI2",
+    "label": "1st ODI: IND v SRI",
+    "date": "2026-12-13T14:00:00+05:30",
+    "format": "ODI",
+    "tour": "sri-lanka-tour-of-india-2026-odi"
+  },
+  {
+    "matchNum": 450,
+    "key": "AUTO_M_IND_SRI_ODI2_Dec16",
+    "gender": "M",
+    "team1": "MOIND3",
+    "team2": "MOSRI2",
+    "label": "2nd ODI: IND v SRI",
+    "date": "2026-12-16T14:00:00+05:30",
+    "format": "ODI",
+    "tour": "sri-lanka-tour-of-india-2026-odi"
+  },
+  {
+    "matchNum": 451,
+    "key": "AUTO_M_IND_SRI_ODI3_Dec19",
+    "gender": "M",
+    "team1": "MOIND3",
+    "team2": "MOSRI2",
+    "label": "3rd ODI: IND v SRI",
+    "date": "2026-12-19T14:00:00+05:30",
+    "format": "ODI",
+    "tour": "sri-lanka-tour-of-india-2026-odi"
+  },
+  {
+    "matchNum": 452,
+    "key": "AUTO_M_IND_SRI_T20I1_Dec22",
+    "gender": "M",
+    "team1": "MTIND5",
+    "team2": "MTSRI4",
+    "label": "1st T20I: IND v SRI",
+    "date": "2026-12-22T19:00:00+05:30",
+    "format": "T20",
+    "tour": "sri-lanka-tour-of-india-2026-t20i"
+  },
+  {
+    "matchNum": 453,
+    "key": "AUTO_M_IND_SRI_T20I2_Dec24",
+    "gender": "M",
+    "team1": "MTIND5",
+    "team2": "MTSRI4",
+    "label": "2nd T20I: IND v SRI",
+    "date": "2026-12-24T19:00:00+05:30",
+    "format": "T20",
+    "tour": "sri-lanka-tour-of-india-2026-t20i"
+  },
+  {
+    "matchNum": 454,
+    "key": "AUTO_M_IND_SRI_T20I3_Dec27",
+    "gender": "M",
+    "team1": "MTIND5",
+    "team2": "MTSRI4",
+    "label": "3rd T20I: IND v SRI",
+    "date": "2026-12-27T19:00:00+05:30",
+    "format": "T20",
+    "tour": "sri-lanka-tour-of-india-2026-t20i"
   }
 ]

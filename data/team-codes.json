@@ -570,5 +570,21 @@
   "WTBAN": {
     "flag": "🏏",
     "name": "Bangladesh Women"
+  },
+  "MOIND3": {
+    "flag": "🇮🇳",
+    "name": "India"
+  },
+  "MOSRI2": {
+    "flag": "🇱🇰",
+    "name": "Sri Lanka"
+  },
+  "MTIND5": {
+    "flag": "🇮🇳",
+    "name": "India"
+  },
+  "MTSRI4": {
+    "flag": "🇱🇰",
+    "name": "Sri Lanka"
   }
 }
