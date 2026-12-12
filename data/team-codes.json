@@ -586,5 +586,21 @@
   "MTSRI4": {
     "flag": "🇱🇰",
     "name": "Sri Lanka"
+  },
+  "WOSOU": {
+    "flag": "🏏",
+    "name": "South Africa Women"
+  },
+  "WOIND": {
+    "flag": "🏏",
+    "name": "India Women"
+  },
+  "WTSOU": {
+    "flag": "🏏",
+    "name": "South Africa Women"
+  },
+  "WTIND2": {
+    "flag": "🏏",
+    "name": "India Women"
   }
 }

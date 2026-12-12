@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1195,
+ "count": 1207,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -11,7 +11,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "597806",
    "cricsheet_id": "5d2eda89",
@@ -29,7 +31,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "597821",
    "cricsheet_id": "185e6c0c",
@@ -46,7 +50,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "The Hundred Women's Competition 2026"
+    "The Hundred Women's Competition 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "883405",
    "cricsheet_id": "cb08b611",
@@ -65,7 +71,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "372317",
    "cricsheet_id": "53cd8da6",
@@ -83,7 +91,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1212830",
    "cricsheet_id": "721e0199",
@@ -103,7 +113,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "597811",
    "cricsheet_id": "201fef33",
@@ -122,7 +134,8 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "54172",
    "cricsheet_id": "a3ead8da",
@@ -139,7 +152,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1464461",
    "cricsheet_id": "583ce32c",
@@ -169,7 +184,8 @@
     "renuka singh thakur"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "960853",
    "cricsheet_id": "7298db76",
@@ -185,7 +201,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1464471",
    "cricsheet_id": "4d622fee",
@@ -202,7 +220,8 @@
    "tours": [
     "Women's T20 WC 2026",
     "Women's Caribbean Premier League 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "India Women tour of South Africa 2026 (ODI)"
    ],
    "cricinfo_id": "960715",
    "cricsheet_id": "9c3d4e8a",
@@ -237,7 +256,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1289676",
    "cricsheet_id": "5f22ccae",
@@ -877,7 +898,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Women's Caribbean Premier League 2026"
+    "Women's Caribbean Premier League 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "600731",
    "cricsheet_id": "06659caa",
@@ -894,7 +917,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "922481",
    "cricsheet_id": "e60f81c9",
@@ -913,7 +938,9 @@
    "tours": [
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
-    "Women's Caribbean Premier League 2026"
+    "Women's Caribbean Premier League 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "351836",
    "cricsheet_id": "63e3b6b3",
@@ -931,7 +958,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "The Hundred Women's Competition 2026"
+    "The Hundred Women's Competition 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1163087",
    "cricsheet_id": "d2b1f515",
@@ -948,7 +977,8 @@
     "sune luus"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (ODI)"
    ],
    "cricinfo_id": "487007",
    "cricsheet_id": "6d76bc23",
@@ -966,7 +996,9 @@
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
     "Women's Caribbean Premier League 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "939249",
    "cricsheet_id": "ea544967",
@@ -986,7 +1018,8 @@
    "tours": [
     "Women's T20 WC 2026",
     "Women's Caribbean Premier League 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "453370",
    "cricsheet_id": "4d4605e6",
@@ -1003,7 +1036,9 @@
     "sinalo jafta"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "499254",
    "cricsheet_id": "34304210",
@@ -1018,7 +1053,9 @@
     "ayabonga khaka"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "387261",
    "cricsheet_id": "0d518f89",
@@ -1050,7 +1087,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Women's Caribbean Premier League 2026"
+    "Women's Caribbean Premier League 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "971203",
    "cricsheet_id": "686362af",
@@ -1065,7 +1104,8 @@
     "kayla reyneke"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1331328",
    "cricsheet_id": "9e5f4ad7",
@@ -1082,7 +1122,9 @@
     "tumi sekhukhune"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "939229",
    "cricsheet_id": "6e28e586",
@@ -1097,7 +1139,8 @@
     "karabo meso"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "India Women tour of South Africa 2026 (ODI)"
    ],
    "cricinfo_id": "1340108",
    "cricsheet_id": "130336c6",
@@ -5454,7 +5497,9 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "cricinfo_id": "1464463",
    "cricsheet_id": "34b8cd68",
@@ -16566,23 +16611,13 @@
    "draft_id": 11432,
    "auction_id": null
   },
-  "uncapped:jintimani-kalita": {
-   "aliases": [
-    "jintimani kalita"
-   ],
-   "tours": [
-    "Zimbabwe Women tour of India 2026 (T20I)"
-   ],
-   "display": "Jintimani Kalita",
-   "draft_id": 11454,
-   "auction_id": null
-  },
   "ci:1427355": {
    "aliases": [
     "gunalan kamalini"
    ],
    "tours": [
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "display": "Gunalan Kamalini",
    "cricinfo_id": "1427355",
@@ -16610,7 +16645,8 @@
     "niki prasad"
    ],
    "tours": [
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "display": "Niki Prasad",
    "draft_id": 11458,
@@ -16621,7 +16657,8 @@
     "anushka sharma"
    ],
    "tours": [
-    "Zimbabwe Women tour of India 2026 (T20I)"
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (T20I)"
    ],
    "display": "Anushka Sharma",
    "draft_id": 11461,
@@ -19632,6 +19669,188 @@
    "cricsheet_id": "f9e6e7ef",
    "espn_id": "1159711",
    "draft_id": 12209,
+   "auction_id": null
+  },
+  "ci:482506": {
+   "aliases": [
+    "anneke bosch"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Anneke Bosch",
+   "cricinfo_id": "482506",
+   "cricsheet_id": "dcf0e8f4",
+   "espn_id": "482506",
+   "draft_id": 12228,
+   "auction_id": null
+  },
+  "uncapped:alexandra-candler": {
+   "aliases": [
+    "alexandra candler",
+    "alexandra clare candler"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Alexandra Candler",
+   "draft_id": 12230,
+   "auction_id": null
+  },
+  "ci:941933": {
+   "aliases": [
+    "nondumiso shangase"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Nondumiso Shangase",
+   "cricinfo_id": "941933",
+   "cricsheet_id": "b17a4a93",
+   "espn_id": "941933",
+   "draft_id": 12240,
+   "auction_id": null
+  },
+  "ci:1344015": {
+   "aliases": [
+    "caitlin wyngaard"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Caitlin Wyngaard",
+   "cricinfo_id": "1344015",
+   "cricsheet_id": "86ae7e09",
+   "espn_id": "1344015",
+   "draft_id": 12241,
+   "auction_id": null
+  },
+  "ci:960845": {
+   "aliases": [
+    "harleen deol"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Harleen Deol",
+   "cricinfo_id": "960845",
+   "cricsheet_id": "3664712e",
+   "espn_id": "960845",
+   "draft_id": 12245,
+   "auction_id": null
+  },
+  "ci:1255387": {
+   "aliases": [
+    "jintimani kalita",
+    "jintimani nakul kalita"
+   ],
+   "tours": [
+    "Zimbabwe Women tour of India 2026 (T20I)",
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Jintimani Kalita",
+   "draft_id": 11454,
+   "auction_id": null,
+   "cricinfo_id": "1255387",
+   "cricsheet_id": "4c3bbf03",
+   "espn_id": "1255387"
+  },
+  "ci:1289557": {
+   "aliases": [
+    "pratika rawal"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)"
+   ],
+   "display": "Pratika Rawal",
+   "cricinfo_id": "1289557",
+   "cricsheet_id": "45a13dcf",
+   "espn_id": "1289557",
+   "draft_id": 12250,
+   "auction_id": null
+  },
+  "ci:1255540": {
+   "aliases": [
+    "sayali ganesh satghare",
+    "sayali satghare"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (ODI)",
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Sayali Satghare",
+   "cricinfo_id": "1255540",
+   "cricsheet_id": "3708b522",
+   "espn_id": "1255540",
+   "draft_id": 12253,
+   "auction_id": null
+  },
+  "ci:1137543": {
+   "aliases": [
+    "eliz mari marx"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Eliz-Mari Marx",
+   "cricinfo_id": "1137543",
+   "cricsheet_id": "be592751",
+   "espn_id": "1137543",
+   "draft_id": 12265,
+   "auction_id": null
+  },
+  "ci:1331329": {
+   "aliases": [
+    "seshnie naidu"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Seshnie Naidu",
+   "cricinfo_id": "1331329",
+   "cricsheet_id": "ff20c3ed",
+   "espn_id": "1331329",
+   "draft_id": 12267,
+   "auction_id": null
+  },
+  "ci:939263": {
+   "aliases": [
+    "faye tunnicliffe"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Faye Tunnicliffe",
+   "cricinfo_id": "939263",
+   "cricsheet_id": "41f534cd",
+   "espn_id": "939263",
+   "draft_id": 12271,
+   "auction_id": null
+  },
+  "uncapped:yasmeen-khan": {
+   "aliases": [
+    "yasmeen khan"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Yasmeen Khan",
+   "draft_id": 12272,
+   "auction_id": null
+  },
+  "ci:960867": {
+   "aliases": [
+    "amanjot kaur"
+   ],
+   "tours": [
+    "India Women tour of South Africa 2026 (T20I)"
+   ],
+   "display": "Amanjot Kaur",
+   "cricinfo_id": "960867",
+   "cricsheet_id": "eadc8924",
+   "espn_id": "960867",
+   "draft_id": 12278,
    "auction_id": null
   }
  }

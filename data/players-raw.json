@@ -15751,7 +15751,7 @@
     "squad_number": 5,
     "team_code": "WTIND",
     "efppm": 45.0,
-    "pid": "uncapped:jintimani-kalita"
+    "pid": "ci:1255387"
   },
   {
     "id": 11455,
@@ -23472,5 +23472,635 @@
     "team_code": "MTSRI4",
     "efppm": 45.0,
     "pid": "ci:1186658"
+  },
+  {
+    "id": 12227,
+    "name": "Laura Wolvaardt",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:922481"
+  },
+  {
+    "id": 12228,
+    "name": "Anneke Bosch",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:482506"
+  },
+  {
+    "id": 12229,
+    "name": "Tazmin Brits",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:600731"
+  },
+  {
+    "id": 12230,
+    "name": "Alexandra Candler",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "uncapped:alexandra-candler"
+  },
+  {
+    "id": 12231,
+    "name": "Nadine de Klerk",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WOSOU",
+    "efppm": 50.0,
+    "pid": "ci:939249"
+  },
+  {
+    "id": 12232,
+    "name": "Annerie Dercksen",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 6,
+    "team_code": "WOSOU",
+    "efppm": 50.0,
+    "pid": "ci:1163087"
+  },
+  {
+    "id": 12233,
+    "name": "Sinalo Jafta",
+    "country": "South Africa Women",
+    "role": "WK",
+    "squad_number": 7,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:499254"
+  },
+  {
+    "id": 12234,
+    "name": "Marizanne Kapp",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 8,
+    "team_code": "WOSOU",
+    "efppm": 50.0,
+    "pid": "ci:351836"
+  },
+  {
+    "id": 12235,
+    "name": "Ayabonga Khaka",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:387261"
+  },
+  {
+    "id": 12236,
+    "name": "Sune Luus",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "WOSOU",
+    "efppm": 50.0,
+    "pid": "ci:487007"
+  },
+  {
+    "id": 12237,
+    "name": "Karabo Meso",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:1340108"
+  },
+  {
+    "id": 12238,
+    "name": "Nonkululeko Mlaba",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:971203"
+  },
+  {
+    "id": 12239,
+    "name": "Tumi Sekhukhune",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:939229"
+  },
+  {
+    "id": 12240,
+    "name": "Nondumiso Shangase",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:941933"
+  },
+  {
+    "id": 12241,
+    "name": "Caitlin Wyngaard",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "WOSOU",
+    "efppm": 45.0,
+    "pid": "ci:1344015"
+  },
+  {
+    "id": 12242,
+    "name": "Smriti Mandhana",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:597806"
+  },
+  {
+    "id": 12243,
+    "name": "Deepti Sharma",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 2,
+    "team_code": "WOIND",
+    "efppm": 50.0,
+    "pid": "ci:597811"
+  },
+  {
+    "id": 12244,
+    "name": "Yastika Bhatia",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:960715"
+  },
+  {
+    "id": 12245,
+    "name": "Harleen Deol",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:960845"
+  },
+  {
+    "id": 12246,
+    "name": "Richa Ghosh",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1212830"
+  },
+  {
+    "id": 12247,
+    "name": "Kranti Gaud",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1464471"
+  },
+  {
+    "id": 12248,
+    "name": "Jintimani Kalita",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1255387"
+  },
+  {
+    "id": 12249,
+    "name": "Harmanpreet Kaur",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:372317"
+  },
+  {
+    "id": 12250,
+    "name": "Pratika Rawal",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1289557"
+  },
+  {
+    "id": 12251,
+    "name": "Prema Rawat",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1464463"
+  },
+  {
+    "id": 12252,
+    "name": "Jemimah Rodrigues",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:883405"
+  },
+  {
+    "id": 12253,
+    "name": "Sayali Satghare",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 12,
+    "team_code": "WOIND",
+    "efppm": 50.0,
+    "pid": "ci:1255540"
+  },
+  {
+    "id": 12254,
+    "name": "Shafali Verma",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "WOIND",
+    "efppm": 50.0,
+    "pid": "ci:597821"
+  },
+  {
+    "id": 12255,
+    "name": "Nandani Sharma",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1289676"
+  },
+  {
+    "id": 12256,
+    "name": "Shree Charani",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "WOIND",
+    "efppm": 45.0,
+    "pid": "ci:1464461"
+  },
+  {
+    "id": 12257,
+    "name": "Laura Wolvaardt",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:922481"
+  },
+  {
+    "id": 12258,
+    "name": "Anneke Bosch",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:482506"
+  },
+  {
+    "id": 12259,
+    "name": "Tazmin Brits",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:600731"
+  },
+  {
+    "id": 12260,
+    "name": "Nadine de Klerk",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 4,
+    "team_code": "WTSOU",
+    "efppm": 50.0,
+    "pid": "ci:939249"
+  },
+  {
+    "id": 12261,
+    "name": "Annerie Dercksen",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WTSOU",
+    "efppm": 50.0,
+    "pid": "ci:1163087"
+  },
+  {
+    "id": 12262,
+    "name": "Sinalo Jafta",
+    "country": "South Africa Women",
+    "role": "WK",
+    "squad_number": 6,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:499254"
+  },
+  {
+    "id": 12263,
+    "name": "Marizanne Kapp",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 7,
+    "team_code": "WTSOU",
+    "efppm": 50.0,
+    "pid": "ci:351836"
+  },
+  {
+    "id": 12264,
+    "name": "Ayabonga Khaka",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:387261"
+  },
+  {
+    "id": 12265,
+    "name": "Eliz-Mari Marx",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:1137543"
+  },
+  {
+    "id": 12266,
+    "name": "Nonkululeko Mlaba",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:971203"
+  },
+  {
+    "id": 12267,
+    "name": "Seshnie Naidu",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WTSOU",
+    "efppm": 50.0,
+    "pid": "ci:1331329"
+  },
+  {
+    "id": 12268,
+    "name": "Kayla Reyneke",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:1331328"
+  },
+  {
+    "id": 12269,
+    "name": "Tumi Sekhukhune",
+    "country": "South Africa Women",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:939229"
+  },
+  {
+    "id": 12270,
+    "name": "Chloe Tryon",
+    "country": "South Africa Women",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "WTSOU",
+    "efppm": 50.0,
+    "pid": "ci:453370"
+  },
+  {
+    "id": 12271,
+    "name": "Faye Tunnicliffe",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "ci:939263"
+  },
+  {
+    "id": 12272,
+    "name": "Yasmeen Khan",
+    "country": "South Africa Women",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "WTSOU",
+    "efppm": 45.0,
+    "pid": "uncapped:yasmeen-khan"
+  },
+  {
+    "id": 12273,
+    "name": "Smriti Mandhana",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:597806"
+  },
+  {
+    "id": 12274,
+    "name": "Shafali Verma",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 2,
+    "team_code": "WTIND2",
+    "efppm": 50.0,
+    "pid": "ci:597821"
+  },
+  {
+    "id": 12275,
+    "name": "Richa Ghosh",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1212830"
+  },
+  {
+    "id": 12276,
+    "name": "Kranti Gaud",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1464471"
+  },
+  {
+    "id": 12277,
+    "name": "Gunalan Kamalini",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1427355"
+  },
+  {
+    "id": 12278,
+    "name": "Amanjot Kaur",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:960867"
+  },
+  {
+    "id": 12279,
+    "name": "Harmanpreet Kaur",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:372317"
+  },
+  {
+    "id": 12280,
+    "name": "Niki Prasad",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "uncapped:niki-prasad"
+  },
+  {
+    "id": 12281,
+    "name": "Prema Rawat",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1464463"
+  },
+  {
+    "id": 12282,
+    "name": "Arundhati Reddy",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:54172"
+  },
+  {
+    "id": 12283,
+    "name": "Renuka Singh",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:960853"
+  },
+  {
+    "id": 12284,
+    "name": "Jemimah Rodrigues",
+    "country": "India Women",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:883405"
+  },
+  {
+    "id": 12285,
+    "name": "Sayali Satghare",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "WTIND2",
+    "efppm": 50.0,
+    "pid": "ci:1255540"
+  },
+  {
+    "id": 12286,
+    "name": "Anushka Sharma",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "WTIND2",
+    "efppm": 50.0,
+    "pid": "uncapped:anushka-sharma"
+  },
+  {
+    "id": 12287,
+    "name": "Deepti Sharma",
+    "country": "India Women",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "WTIND2",
+    "efppm": 50.0,
+    "pid": "ci:597811"
+  },
+  {
+    "id": 12288,
+    "name": "Nandani Sharma",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 16,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1289676"
+  },
+  {
+    "id": 12289,
+    "name": "Shree Charani",
+    "country": "India Women",
+    "role": "BOWL",
+    "squad_number": 17,
+    "team_code": "WTIND2",
+    "efppm": 45.0,
+    "pid": "ci:1464461"
   }
 ]

@@ -4620,5 +4620,71 @@
     "date": "2026-12-27T19:00:00+05:30",
     "format": "T20",
     "tour": "sri-lanka-tour-of-india-2026-t20i"
+  },
+  {
+    "matchNum": 455,
+    "key": "AUTO_W_SOU_IND_ODI1_Dec16",
+    "gender": "W",
+    "team1": "WOSOU",
+    "team2": "WOIND",
+    "label": "1st ODI: SOU v IND",
+    "date": "2026-12-16T13:30:00+05:30",
+    "format": "ODI",
+    "tour": "india-women-tour-of-south-africa-2026-odi"
+  },
+  {
+    "matchNum": 456,
+    "key": "AUTO_W_SOU_IND_ODI2_Dec19",
+    "gender": "W",
+    "team1": "WOSOU",
+    "team2": "WOIND",
+    "label": "2nd ODI: SOU v IND",
+    "date": "2026-12-19T17:30:00+05:30",
+    "format": "ODI",
+    "tour": "india-women-tour-of-south-africa-2026-odi"
+  },
+  {
+    "matchNum": 457,
+    "key": "AUTO_W_SOU_IND_ODI3_Dec22",
+    "gender": "W",
+    "team1": "WOSOU",
+    "team2": "WOIND",
+    "label": "3rd ODI: SOU v IND",
+    "date": "2026-12-22T17:30:00+05:30",
+    "format": "ODI",
+    "tour": "india-women-tour-of-south-africa-2026-odi"
+  },
+  {
+    "matchNum": 458,
+    "key": "AUTO_W_SOU_IND_T20I1_Dec26",
+    "gender": "W",
+    "team1": "WTSOU",
+    "team2": "WTIND2",
+    "label": "1st T20I: SOU v IND",
+    "date": "2026-12-26T21:30:00+05:30",
+    "format": "T20",
+    "tour": "india-women-tour-of-south-africa-2026-t20i"
+  },
+  {
+    "matchNum": 459,
+    "key": "AUTO_W_SOU_IND_T20I2_Dec29",
+    "gender": "W",
+    "team1": "WTSOU",
+    "team2": "WTIND2",
+    "label": "2nd T20I: SOU v IND",
+    "date": "2026-12-29T21:30:00+05:30",
+    "format": "T20",
+    "tour": "india-women-tour-of-south-africa-2026-t20i"
+  },
+  {
+    "matchNum": 460,
+    "key": "AUTO_W_SOU_IND_T20I3_Dec30",
+    "gender": "W",
+    "team1": "WTSOU",
+    "team2": "WTIND2",
+    "label": "3rd T20I: SOU v IND",
+    "date": "2026-12-30T21:30:00+05:30",
+    "format": "T20",
+    "tour": "india-women-tour-of-south-africa-2026-t20i"
   }
 ]
