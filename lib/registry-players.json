@@ -15400,19 +15400,6 @@
    "draft_id": 11092,
    "auction_id": null
   },
-  "uncapped:alex-carey": {
-   "aliases": [
-    "alex carey"
-   ],
-   "tours": [
-    "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (ODI)",
-    "Big Bash League 2026-27"
-   ],
-   "display": "Alex Carey",
-   "draft_id": 11106,
-   "auction_id": null
-  },
   "ci:489889": {
    "aliases": [
     "pat cummins"
@@ -19907,17 +19894,6 @@
    "draft_id": 12278,
    "auction_id": null
   },
-  "uncapped:michael-archer": {
-   "aliases": [
-    "michael archer"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Michael Archer",
-   "draft_id": 12290,
-   "auction_id": null
-  },
   "ci:272477": {
    "aliases": [
     "jason behrendorff"
@@ -19975,17 +19951,6 @@
    "cricsheet_id": "898e628d",
    "espn_id": "931603",
    "draft_id": 12296,
-   "auction_id": null
-  },
-  "uncapped:sam-elliott": {
-   "aliases": [
-    "sam elliott"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Sam Elliott",
-   "draft_id": 12297,
    "auction_id": null
   },
   "ci:1168049": {
@@ -20113,17 +20078,6 @@
    "cricbuzz_id": "52502",
    "cricbuzz_tier": 1
   },
-  "uncapped:albert-esterhuysen": {
-   "aliases": [
-    "albert esterhuysen"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Albert Esterhuysen",
-   "draft_id": 12315,
-   "auction_id": null
-  },
   "ci:1168687": {
    "aliases": [
     "sam fanning"
@@ -20231,17 +20185,6 @@
    "cricbuzz_id": "8506",
    "cricbuzz_tier": 1
   },
-  "uncapped:corey-wasley": {
-   "aliases": [
-    "corey wasley"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Corey Wasley",
-   "draft_id": 12325,
-   "auction_id": null
-  },
   "ci:1356604": {
    "aliases": [
     "thomas balkin",
@@ -20342,17 +20285,6 @@
    "cricsheet_id": "0164b064",
    "espn_id": "376169",
    "draft_id": 12337,
-   "auction_id": null
-  },
-  "uncapped:oli-patterson": {
-   "aliases": [
-    "oli patterson"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Oli Patterson",
-   "draft_id": 12338,
    "auction_id": null
   },
   "ci:444970": {
@@ -20474,28 +20406,6 @@
    "draft_id": 12353,
    "auction_id": null
   },
-  "uncapped:riley-kingsell": {
-   "aliases": [
-    "riley kingsell"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Riley Kingsell",
-   "draft_id": 12354,
-   "auction_id": null
-  },
-  "uncapped:fergus-o-neill": {
-   "aliases": [
-    "fergus o neill"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Fergus O'Neill",
-   "draft_id": 12355,
-   "auction_id": null
-  },
   "ci:1205981": {
    "aliases": [
     "corey rocchiccioli"
@@ -20555,17 +20465,6 @@
    "draft_id": 12361,
    "auction_id": null
   },
-  "uncapped:wes-agar": {
-   "aliases": [
-    "wes agar"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Wes Agar",
-   "draft_id": 12363,
-   "auction_id": null
-  },
   "ci:501011": {
    "aliases": [
     "cameron bancroft"
@@ -20581,28 +20480,6 @@
    "auction_id": null,
    "cricbuzz_id": "8489",
    "cricbuzz_tier": 1
-  },
-  "uncapped:james-bazley": {
-   "aliases": [
-    "james bazley"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "James Bazley",
-   "draft_id": 12365,
-   "auction_id": null
-  },
-  "uncapped:hugo-burdon": {
-   "aliases": [
-    "hugo burdon"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Hugo Burdon",
-   "draft_id": 12368,
-   "auction_id": null
   },
   "ci:1081730": {
    "aliases": [
@@ -20630,17 +20507,6 @@
    "cricsheet_id": "15b39832",
    "espn_id": "1088615",
    "draft_id": 12372,
-   "auction_id": null
-  },
-  "uncapped:harry-hoekstra": {
-   "aliases": [
-    "harry hoekstra"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Harry Hoekstra",
-   "draft_id": 12373,
    "auction_id": null
   },
   "ci:1393951": {
@@ -20671,28 +20537,6 @@
    "draft_id": 12375,
    "auction_id": null
   },
-  "uncapped:aidan-oconnor": {
-   "aliases": [
-    "aidan oconnor"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Aidan O’Connor",
-   "draft_id": 12376,
-   "auction_id": null
-  },
-  "uncapped:william-salzmann": {
-   "aliases": [
-    "william salzmann"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "William Salzmann",
-   "draft_id": 12377,
-   "auction_id": null
-  },
   "ci:219889": {
    "aliases": [
     "david warner"
@@ -20705,50 +20549,6 @@
    "cricsheet_id": "dcce6f09",
    "espn_id": "219889",
    "draft_id": 12380,
-   "auction_id": null
-  },
-  "uncapped:lachlan-bangs": {
-   "aliases": [
-    "lachlan bangs"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Lachlan Bangs",
-   "draft_id": 12381,
-   "auction_id": null
-  },
-  "uncapped:harjas-singh": {
-   "aliases": [
-    "harjas singh"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Harjas Singh",
-   "draft_id": 12385,
-   "auction_id": null
-  },
-  "uncapped:mackenzie-harvey": {
-   "aliases": [
-    "mackenzie harvey"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Mackenzie Harvey",
-   "draft_id": 12386,
-   "auction_id": null
-  },
-  "uncapped:thomas-kelly": {
-   "aliases": [
-    "thomas kelly"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Thomas Kelly",
-   "draft_id": 12387,
    "auction_id": null
   },
   "ci:785323": {
@@ -20777,61 +20577,6 @@
    "cricsheet_id": "0ea1455a",
    "espn_id": "713195",
    "draft_id": 12389,
-   "auction_id": null
-  },
-  "uncapped:mitchell-perry": {
-   "aliases": [
-    "mitchell perry"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Mitchell Perry",
-   "draft_id": 12390,
-   "auction_id": null
-  },
-  "uncapped:lloyd-pope": {
-   "aliases": [
-    "lloyd pope"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Lloyd Pope",
-   "draft_id": 12391,
-   "auction_id": null
-  },
-  "uncapped:jason-sangha": {
-   "aliases": [
-    "jason sangha"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Jason Sangha",
-   "draft_id": 12392,
-   "auction_id": null
-  },
-  "uncapped:ben-stokes": {
-   "aliases": [
-    "ben stokes"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Ben Stokes",
-   "draft_id": 12395,
-   "auction_id": null
-  },
-  "uncapped:tom-straker": {
-   "aliases": [
-    "tom straker"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Tom Straker",
-   "draft_id": 12396,
    "auction_id": null
   },
   "ci:837611": {
@@ -20876,17 +20621,6 @@
    "draft_id": 12399,
    "auction_id": null
   },
-  "uncapped:iain-carlisle": {
-   "aliases": [
-    "iain carlisle"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Iain Carlisle",
-   "draft_id": 12400,
-   "auction_id": null
-  },
   "ci:779929": {
    "aliases": [
     "nick hobson"
@@ -20899,17 +20633,6 @@
    "cricsheet_id": "4312e0fd",
    "espn_id": "779929",
    "draft_id": 12405,
-   "auction_id": null
-  },
-  "uncapped:will-prestwidge": {
-   "aliases": [
-    "will prestwidge"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Will Prestwidge",
-   "draft_id": 12410,
    "auction_id": null
   },
   "ci:533042": {
@@ -20927,17 +20650,6 @@
    "cricsheet_id": "6834d1f2",
    "espn_id": "533042"
   },
-  "uncapped:tim-ward": {
-   "aliases": [
-    "tim ward"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Tim Ward",
-   "draft_id": 12413,
-   "auction_id": null
-  },
   "ci:781285": {
    "aliases": [
     "jake weatherald"
@@ -20950,28 +20662,6 @@
    "cricsheet_id": "edc7ddb6",
    "espn_id": "781285",
    "draft_id": 12414,
-   "auction_id": null
-  },
-  "uncapped:beau-webster": {
-   "aliases": [
-    "beau webster"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Beau Webster",
-   "draft_id": 12415,
-   "auction_id": null
-  },
-  "uncapped:austin-anlezark": {
-   "aliases": [
-    "austin anlezark"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Austin Anlezark",
-   "draft_id": 12418,
    "auction_id": null
   },
   "ci:557295": {
@@ -21016,17 +20706,6 @@
    "draft_id": 12422,
    "auction_id": null
   },
-  "uncapped:todd-murphy": {
-   "aliases": [
-    "todd murphy"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Todd Murphy",
-   "draft_id": 12424,
-   "auction_id": null
-  },
   "ci:1062334": {
    "aliases": [
     "matthew spoors"
@@ -21069,17 +20748,6 @@
    "draft_id": 12432,
    "auction_id": null
   },
-  "uncapped:macalister-wright": {
-   "aliases": [
-    "macalister wright"
-   ],
-   "tours": [
-    "Big Bash League 2026-27"
-   ],
-   "display": "Macalister Wright",
-   "draft_id": 12433,
-   "auction_id": null
-  },
   "ci:683445": {
    "aliases": [
     "sathya sandeepani"
@@ -21115,6 +20783,440 @@
    "display": "Chethana Vimukthi",
    "draft_id": 12448,
    "auction_id": null
+  },
+  "ci:1499150": {
+   "aliases": [
+    "michael archer"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Michael Archer",
+   "draft_id": 12290,
+   "auction_id": null,
+   "cricinfo_id": "1499150",
+   "cricsheet_id": "1bcdaf62",
+   "espn_id": "1499150"
+  },
+  "ci:1219974": {
+   "aliases": [
+    "sam elliott"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Sam Elliott",
+   "draft_id": 12297,
+   "auction_id": null,
+   "cricinfo_id": "1219974",
+   "cricsheet_id": "00cda8e4",
+   "espn_id": "1219974"
+  },
+  "ci:1499151": {
+   "aliases": [
+    "albert esterhuysen"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Albert Esterhuysen",
+   "draft_id": 12315,
+   "auction_id": null,
+   "cricinfo_id": "1499151",
+   "cricsheet_id": "d12f9a43",
+   "espn_id": "1499151"
+  },
+  "ci:1393954": {
+   "aliases": [
+    "corey wasley"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Corey Wasley",
+   "draft_id": 12325,
+   "auction_id": null,
+   "cricinfo_id": "1393954",
+   "cricsheet_id": "417cb74f",
+   "espn_id": "1393954"
+  },
+  "ci:1451793": {
+   "aliases": [
+    "oli patterson",
+    "oliver patterson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Oli Patterson",
+   "draft_id": 12338,
+   "auction_id": null,
+   "cricinfo_id": "1451793",
+   "cricsheet_id": "069a5170",
+   "espn_id": "1451793"
+  },
+  "ci:1451790": {
+   "aliases": [
+    "riley kingsell"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Riley Kingsell",
+   "draft_id": 12354,
+   "auction_id": null,
+   "cricinfo_id": "1451790",
+   "cricsheet_id": "18d06c98",
+   "espn_id": "1451790"
+  },
+  "ci:959833": {
+   "aliases": [
+    "wes agar"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Wes Agar",
+   "draft_id": 12363,
+   "auction_id": null,
+   "cricinfo_id": "959833",
+   "cricsheet_id": "15de1f5d",
+   "espn_id": "959833"
+  },
+  "ci:709675": {
+   "aliases": [
+    "james bazley"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "James Bazley",
+   "draft_id": 12365,
+   "auction_id": null,
+   "cricinfo_id": "709675",
+   "cricsheet_id": "003d49e6",
+   "espn_id": "709675"
+  },
+  "ci:1292752": {
+   "aliases": [
+    "hugo burdon"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Hugo Burdon",
+   "draft_id": 12368,
+   "auction_id": null,
+   "cricinfo_id": "1292752",
+   "cricsheet_id": "309e9b1c",
+   "espn_id": "1292752"
+  },
+  "ci:1451774": {
+   "aliases": [
+    "harry hoekstra"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harry Hoekstra",
+   "draft_id": 12373,
+   "auction_id": null,
+   "cricinfo_id": "1451774",
+   "cricsheet_id": "719c8223",
+   "espn_id": "1451774"
+  },
+  "ci:1295845": {
+   "aliases": [
+    "will salzmann",
+    "william salzmann"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "William Salzmann",
+   "draft_id": 12377,
+   "auction_id": null,
+   "cricinfo_id": "1295845",
+   "cricsheet_id": "9f7a3280",
+   "espn_id": "1295845"
+  },
+  "ci:1295054": {
+   "aliases": [
+    "lachie bangs",
+    "lachlan bangs"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lachlan Bangs",
+   "draft_id": 12381,
+   "auction_id": null,
+   "cricinfo_id": "1295054",
+   "cricsheet_id": null,
+   "espn_id": "1295054"
+  },
+  "ci:326434": {
+   "aliases": [
+    "alex carey"
+   ],
+   "tours": [
+    "Australia tour of South Africa 2026/27 (ODI)",
+    "Big Bash League 2026-27",
+    "England tour of Australia 2026 (ODI)"
+   ],
+   "display": "Alex Carey",
+   "draft_id": 11106,
+   "auction_id": null,
+   "cricinfo_id": "326434",
+   "cricsheet_id": "69d03465",
+   "espn_id": "326434"
+  },
+  "ci:1356602": {
+   "aliases": [
+    "harjas singh"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harjas Singh",
+   "draft_id": 12385,
+   "auction_id": null,
+   "cricinfo_id": "1356602",
+   "cricsheet_id": null,
+   "espn_id": "1356602"
+  },
+  "ci:1076382": {
+   "aliases": [
+    "mackenzie harvey"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Mackenzie Harvey",
+   "draft_id": 12386,
+   "auction_id": null,
+   "cricinfo_id": "1076382",
+   "cricsheet_id": "47dc9794",
+   "espn_id": "1076382"
+  },
+  "ci:1202263": {
+   "aliases": [
+    "thomas kelly",
+    "tom kelly"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Thomas Kelly",
+   "draft_id": 12387,
+   "auction_id": null,
+   "cricinfo_id": "1202263",
+   "cricsheet_id": "6ceb94d0",
+   "espn_id": "1202263"
+  },
+  "ci:1088619": {
+   "aliases": [
+    "mitchell perry"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Mitchell Perry",
+   "draft_id": 12390,
+   "auction_id": null,
+   "cricinfo_id": "1088619",
+   "cricsheet_id": "442461fa",
+   "espn_id": "1088619"
+  },
+  "ci:1076721": {
+   "aliases": [
+    "l pope",
+    "lloyd pope"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lloyd Pope",
+   "draft_id": 12391,
+   "auction_id": null,
+   "cricinfo_id": "1076721",
+   "cricsheet_id": "616a8149",
+   "espn_id": "1076721"
+  },
+  "ci:959827": {
+   "aliases": [
+    "jason sangha"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jason Sangha",
+   "draft_id": 12392,
+   "auction_id": null,
+   "cricinfo_id": "959827",
+   "cricsheet_id": "8e3cb0e9",
+   "espn_id": "959827"
+  },
+  "ci:311158": {
+   "aliases": [
+    "ben stokes"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Ben Stokes",
+   "draft_id": 12395,
+   "auction_id": null,
+   "cricinfo_id": "311158",
+   "cricsheet_id": "e087956b",
+   "espn_id": "311158"
+  },
+  "ci:1356606": {
+   "aliases": [
+    "tom straker"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tom Straker",
+   "draft_id": 12396,
+   "auction_id": null,
+   "cricinfo_id": "1356606",
+   "cricsheet_id": "5355168d",
+   "espn_id": "1356606"
+  },
+  "ci:1090046": {
+   "aliases": [
+    "iain carlisle"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Iain Carlisle",
+   "draft_id": 12400,
+   "auction_id": null,
+   "cricinfo_id": "1090046",
+   "cricsheet_id": "82a50491",
+   "espn_id": "1090046"
+  },
+  "ci:1292751": {
+   "aliases": [
+    "will prestwidge"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Will Prestwidge",
+   "draft_id": 12410,
+   "auction_id": null,
+   "cricinfo_id": "1292751",
+   "cricsheet_id": "bdf7a718",
+   "espn_id": "1292751"
+  },
+  "ci:1213975": {
+   "aliases": [
+    "tim ward",
+    "timothy ward"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tim Ward",
+   "draft_id": 12413,
+   "auction_id": null,
+   "cricinfo_id": "1213975",
+   "cricsheet_id": "fdd837ba",
+   "espn_id": "1213975"
+  },
+  "ci:381329": {
+   "aliases": [
+    "beau webster"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Beau Webster",
+   "draft_id": 12415,
+   "auction_id": null,
+   "cricinfo_id": "381329",
+   "cricsheet_id": "56b93d46",
+   "espn_id": "381329"
+  },
+  "ci:1357425": {
+   "aliases": [
+    "austin anlezark"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Austin Anlezark",
+   "draft_id": 12418,
+   "auction_id": null,
+   "cricinfo_id": "1357425",
+   "cricsheet_id": "3adc8219",
+   "espn_id": "1357425"
+  },
+  "ci:1193685": {
+   "aliases": [
+    "todd murphy"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Todd Murphy",
+   "draft_id": 12424,
+   "auction_id": null,
+   "cricinfo_id": "1193685",
+   "cricsheet_id": "ac2e7ec0",
+   "espn_id": "1193685"
+  },
+  "ci:816627": {
+   "aliases": [
+    "macalister wright"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Macalister Wright",
+   "draft_id": 12433,
+   "auction_id": null,
+   "cricinfo_id": "816627",
+   "cricsheet_id": "bd920a2c",
+   "espn_id": "816627"
+  },
+  "ci:1304286": {
+   "aliases": [
+    "fergus o neill",
+    "fergus o'neill",
+    "fergus oneill",
+    "fergus o’neill"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Fergus O'Neill",
+   "draft_id": 12355,
+   "auction_id": null,
+   "cricinfo_id": "1304286",
+   "cricsheet_id": "39d608d4",
+   "espn_id": "1304286"
+  },
+  "ci:1415033": {
+   "aliases": [
+    "aidan o connor",
+    "aidan o'connor",
+    "aidan oconnor",
+    "aidan o’connor"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Aidan O’Connor",
+   "draft_id": 12376,
+   "auction_id": null,
+   "cricinfo_id": "1415033",
+   "cricsheet_id": "46804558",
+   "espn_id": "1415033"
   }
  }
 }
