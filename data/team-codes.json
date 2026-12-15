@@ -602,5 +602,45 @@
   "WTIND2": {
     "flag": "🏏",
     "name": "India Women"
+  },
+  "MTMEL3": {
+    "flag": "🏏",
+    "name": "Melbourne Renegades"
+  },
+  "MTPER2": {
+    "flag": "🏏",
+    "name": "Perth Scorchers"
+  },
+  "MTBRI2": {
+    "flag": "🏏",
+    "name": "Brisbane Heat"
+  },
+  "MTSYD3": {
+    "flag": "🏏",
+    "name": "Sydney Sixers"
+  },
+  "MTSYD4": {
+    "flag": "🏏",
+    "name": "Sydney Thunder"
+  },
+  "MTADE2": {
+    "flag": "🏏",
+    "name": "Adelaide Strikers"
+  },
+  "MTHOB2": {
+    "flag": "🏏",
+    "name": "Hobart Hurricanes"
+  },
+  "MTMEL4": {
+    "flag": "🏏",
+    "name": "Melbourne Stars"
+  },
+  "WOSRI": {
+    "flag": "🏏",
+    "name": "Sri Lanka Women"
+  },
+  "WOAUS2": {
+    "flag": "🏏",
+    "name": "Australia Women"
   }
 }

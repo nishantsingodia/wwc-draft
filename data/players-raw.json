@@ -19141,7 +19141,7 @@
     "squad_number": 9,
     "team_code": "MTAUS",
     "efppm": 45.0,
-    "pid": "uncapped:jake-fraser-mcgurk"
+    "pid": "ci:1168049"
   },
   {
     "id": 11794,
@@ -19181,7 +19181,7 @@
     "squad_number": 13,
     "team_code": "MTAUS",
     "efppm": 45.0,
-    "pid": "uncapped:lachlan-shaw"
+    "pid": "ci:1295846"
   },
   {
     "id": 11798,
@@ -24102,5 +24102,1735 @@
     "team_code": "WTIND2",
     "efppm": 45.0,
     "pid": "ci:1464461"
+  },
+  {
+    "id": 12290,
+    "name": "Michael Archer",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "uncapped:michael-archer"
+  },
+  {
+    "id": 12291,
+    "name": "Jonny Bairstow",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:297433"
+  },
+  {
+    "id": 12292,
+    "name": "Jason Behrendorff",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:272477"
+  },
+  {
+    "id": 12293,
+    "name": "Michael Bracewell",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:326968"
+  },
+  {
+    "id": 12294,
+    "name": "Josh Brown",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1223047"
+  },
+  {
+    "id": 12295,
+    "name": "Harry Dixon",
+    "country": "Melbourne Renegades",
+    "role": "AR",
+    "squad_number": 6,
+    "team_code": "MTMEL3",
+    "efppm": 50.0,
+    "pid": "ci:1357423"
+  },
+  {
+    "id": 12296,
+    "name": "Brendan Doggett",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:931603"
+  },
+  {
+    "id": 12297,
+    "name": "Sam Elliott",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "uncapped:sam-elliott"
+  },
+  {
+    "id": 12298,
+    "name": "Jake Fraser-McGurk",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1168049"
+  },
+  {
+    "id": 12299,
+    "name": "Matt Hennig",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1446921"
+  },
+  {
+    "id": 12300,
+    "name": "Caleb Jewell",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:834741"
+  },
+  {
+    "id": 12301,
+    "name": "Chris Lynn",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:326637"
+  },
+  {
+    "id": 12302,
+    "name": "Ben Manenti",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1065115"
+  },
+  {
+    "id": 12303,
+    "name": "Mustafizur Rahman",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:330902"
+  },
+  {
+    "id": 12304,
+    "name": "Oliver Peake",
+    "country": "Melbourne Renegades",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1418371"
+  },
+  {
+    "id": 12305,
+    "name": "Tom Rogers",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 16,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:627627"
+  },
+  {
+    "id": 12306,
+    "name": "Callum Stow",
+    "country": "Melbourne Renegades",
+    "role": "BOWL",
+    "squad_number": 17,
+    "team_code": "MTMEL3",
+    "efppm": 45.0,
+    "pid": "ci:1446918"
+  },
+  {
+    "id": 12307,
+    "name": "Will Sutherland",
+    "country": "Melbourne Renegades",
+    "role": "AR",
+    "squad_number": 18,
+    "team_code": "MTMEL3",
+    "efppm": 50.0,
+    "pid": "ci:1076722"
+  },
+  {
+    "id": 12308,
+    "name": "Ashton Agar",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:505120"
+  },
+  {
+    "id": 12309,
+    "name": "Mahli Beardman",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1393948"
+  },
+  {
+    "id": 12310,
+    "name": "Cooper Connolly",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1210488"
+  },
+  {
+    "id": 12311,
+    "name": "Brody Couch",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1219972"
+  },
+  {
+    "id": 12312,
+    "name": "Zak Crawley",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:665053"
+  },
+  {
+    "id": 12313,
+    "name": "Joel Curtis",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1334874"
+  },
+  {
+    "id": 12314,
+    "name": "Aneurin Donald",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:562281"
+  },
+  {
+    "id": 12315,
+    "name": "Albert Esterhuysen",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "uncapped:albert-esterhuysen"
+  },
+  {
+    "id": 12316,
+    "name": "Sam Fanning",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1168687"
+  },
+  {
+    "id": 12317,
+    "name": "Aaron Hardie",
+    "country": "Perth Scorchers",
+    "role": "AR",
+    "squad_number": 10,
+    "team_code": "MTPER2",
+    "efppm": 50.0,
+    "pid": "ci:1124283"
+  },
+  {
+    "id": 12318,
+    "name": "Calvin Harrison",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:859899"
+  },
+  {
+    "id": 12319,
+    "name": "Will Malajczuk",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1503855"
+  },
+  {
+    "id": 12320,
+    "name": "Mitchell Marsh",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:272450"
+  },
+  {
+    "id": 12321,
+    "name": "Lance Morris",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:1125317"
+  },
+  {
+    "id": 12322,
+    "name": "Joel Paris",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:501012"
+  },
+  {
+    "id": 12323,
+    "name": "Jhye Richardson",
+    "country": "Perth Scorchers",
+    "role": "BOWL",
+    "squad_number": 16,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:774223"
+  },
+  {
+    "id": 12324,
+    "name": "Ashton Turner",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 17,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "ci:500268"
+  },
+  {
+    "id": 12325,
+    "name": "Corey Wasley",
+    "country": "Perth Scorchers",
+    "role": "BAT",
+    "squad_number": 18,
+    "team_code": "MTPER2",
+    "efppm": 45.0,
+    "pid": "uncapped:corey-wasley"
+  },
+  {
+    "id": 12326,
+    "name": "Thomas Balkin",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1356604"
+  },
+  {
+    "id": 12327,
+    "name": "Xavier Bartlett",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1050545"
+  },
+  {
+    "id": 12328,
+    "name": "Max Bryant",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1088608"
+  },
+  {
+    "id": 12329,
+    "name": "Tom Curran",
+    "country": "Brisbane Heat",
+    "role": "AR",
+    "squad_number": 4,
+    "team_code": "MTBRI2",
+    "efppm": 50.0,
+    "pid": "ci:550235"
+  },
+  {
+    "id": 12330,
+    "name": "Lachlan Hearne",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1170468"
+  },
+  {
+    "id": 12331,
+    "name": "Bevon Jacobs",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1410577"
+  },
+  {
+    "id": 12332,
+    "name": "Spencer Johnson",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1123718"
+  },
+  {
+    "id": 12333,
+    "name": "Usman Khawaja",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:215155"
+  },
+  {
+    "id": 12334,
+    "name": "Matthew Kuhnemann",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:774219"
+  },
+  {
+    "id": 12335,
+    "name": "Marnus Labuschagne",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:787987"
+  },
+  {
+    "id": 12336,
+    "name": "Nathan McSweeney",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1124290"
+  },
+  {
+    "id": 12337,
+    "name": "Michael Neser",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:376169"
+  },
+  {
+    "id": 12338,
+    "name": "Oli Patterson",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "uncapped:oli-patterson"
+  },
+  {
+    "id": 12339,
+    "name": "Jimmy Peirson",
+    "country": "Brisbane Heat",
+    "role": "WK",
+    "squad_number": 14,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:444970"
+  },
+  {
+    "id": 12340,
+    "name": "Matt Renshaw",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:722303"
+  },
+  {
+    "id": 12341,
+    "name": "Tim Robinson",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1290929"
+  },
+  {
+    "id": 12342,
+    "name": "Gurinder Sandhu",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 17,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:499660"
+  },
+  {
+    "id": 12343,
+    "name": "Callum Vidler",
+    "country": "Brisbane Heat",
+    "role": "BOWL",
+    "squad_number": 18,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1357426"
+  },
+  {
+    "id": 12344,
+    "name": "Hugh Weibgen",
+    "country": "Brisbane Heat",
+    "role": "BAT",
+    "squad_number": 19,
+    "team_code": "MTBRI2",
+    "efppm": 45.0,
+    "pid": "ci:1356603"
+  },
+  {
+    "id": 12345,
+    "name": "Jack Wildermuth",
+    "country": "Brisbane Heat",
+    "role": "AR",
+    "squad_number": 20,
+    "team_code": "MTBRI2",
+    "efppm": 50.0,
+    "pid": "ci:570854"
+  },
+  {
+    "id": 12346,
+    "name": "Sean Abbott",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:398666"
+  },
+  {
+    "id": 12347,
+    "name": "Jafer Chohan",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1152986"
+  },
+  {
+    "id": 12348,
+    "name": "Joel Davies",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 3,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1295851"
+  },
+  {
+    "id": 12349,
+    "name": "Oliver Davies",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1076377"
+  },
+  {
+    "id": 12350,
+    "name": "Ben Dwarshuis",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:679567"
+  },
+  {
+    "id": 12351,
+    "name": "Jack Edwards",
+    "country": "Sydney Sixers",
+    "role": "AR",
+    "squad_number": 6,
+    "team_code": "MTSYD3",
+    "efppm": 50.0,
+    "pid": "ci:1088610"
+  },
+  {
+    "id": 12352,
+    "name": "Chris Jordan",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:288992"
+  },
+  {
+    "id": 12353,
+    "name": "Hayden Kerr",
+    "country": "Sydney Sixers",
+    "role": "AR",
+    "squad_number": 8,
+    "team_code": "MTSYD3",
+    "efppm": 50.0,
+    "pid": "ci:1163855"
+  },
+  {
+    "id": 12354,
+    "name": "Riley Kingsell",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "uncapped:riley-kingsell"
+  },
+  {
+    "id": 12355,
+    "name": "Fergus O'Neill",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "uncapped:fergus-o-neill"
+  },
+  {
+    "id": 12356,
+    "name": "Josh Philippe",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1124282"
+  },
+  {
+    "id": 12357,
+    "name": "Corey Rocchiccioli",
+    "country": "Sydney Sixers",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1205981"
+  },
+  {
+    "id": 12358,
+    "name": "Jake Scott",
+    "country": "Sydney Sixers",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "MTSYD3",
+    "efppm": 50.0,
+    "pid": "ci:1512023"
+  },
+  {
+    "id": 12359,
+    "name": "Tim Seifert",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:625964"
+  },
+  {
+    "id": 12360,
+    "name": "Lachlan Shaw",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:1295846"
+  },
+  {
+    "id": 12361,
+    "name": "Jordan Silk",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:437669"
+  },
+  {
+    "id": 12362,
+    "name": "Steven Smith",
+    "country": "Sydney Sixers",
+    "role": "BAT",
+    "squad_number": 17,
+    "team_code": "MTSYD3",
+    "efppm": 45.0,
+    "pid": "ci:267192"
+  },
+  {
+    "id": 12363,
+    "name": "Wes Agar",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "uncapped:wes-agar"
+  },
+  {
+    "id": 12364,
+    "name": "Cameron Bancroft",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:501011"
+  },
+  {
+    "id": 12365,
+    "name": "James Bazley",
+    "country": "Sydney Thunder",
+    "role": "AR",
+    "squad_number": 3,
+    "team_code": "MTSYD4",
+    "efppm": 50.0,
+    "pid": "uncapped:james-bazley"
+  },
+  {
+    "id": 12366,
+    "name": "Sam Billings",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:297628"
+  },
+  {
+    "id": 12367,
+    "name": "Trent Boult",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:277912"
+  },
+  {
+    "id": 12368,
+    "name": "Hugo Burdon",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "uncapped:hugo-burdon"
+  },
+  {
+    "id": 12369,
+    "name": "Lockie Ferguson",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:493773"
+  },
+  {
+    "id": 12370,
+    "name": "Matthew Gilkes",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:1081730"
+  },
+  {
+    "id": 12371,
+    "name": "Chris Green",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:787073"
+  },
+  {
+    "id": 12372,
+    "name": "Ryan Hadley",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:1088615"
+  },
+  {
+    "id": 12373,
+    "name": "Harry Hoekstra",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "uncapped:harry-hoekstra"
+  },
+  {
+    "id": 12374,
+    "name": "Sam Konstas",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:1393951"
+  },
+  {
+    "id": 12375,
+    "name": "Nic Maddinson",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:333780"
+  },
+  {
+    "id": 12376,
+    "name": "Aidan O’Connor",
+    "country": "Sydney Thunder",
+    "role": "AR",
+    "squad_number": 14,
+    "team_code": "MTSYD4",
+    "efppm": 50.0,
+    "pid": "uncapped:aidan-oconnor"
+  },
+  {
+    "id": 12377,
+    "name": "William Salzmann",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "uncapped:william-salzmann"
+  },
+  {
+    "id": 12378,
+    "name": "Daniel Sams",
+    "country": "Sydney Thunder",
+    "role": "AR",
+    "squad_number": 16,
+    "team_code": "MTSYD4",
+    "efppm": 50.0,
+    "pid": "ci:826901"
+  },
+  {
+    "id": 12379,
+    "name": "Tanveer Sangha",
+    "country": "Sydney Thunder",
+    "role": "BOWL",
+    "squad_number": 17,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:1170471"
+  },
+  {
+    "id": 12380,
+    "name": "David Warner",
+    "country": "Sydney Thunder",
+    "role": "BAT",
+    "squad_number": 18,
+    "team_code": "MTSYD4",
+    "efppm": 45.0,
+    "pid": "ci:219889"
+  },
+  {
+    "id": 12381,
+    "name": "Lachlan Bangs",
+    "country": "Adelaide Strikers",
+    "role": "AR",
+    "squad_number": 1,
+    "team_code": "MTADE2",
+    "efppm": 50.0,
+    "pid": "uncapped:lachlan-bangs"
+  },
+  {
+    "id": 12382,
+    "name": "Alex Carey",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:alex-carey"
+  },
+  {
+    "id": 12383,
+    "name": "Mark Chapman",
+    "country": "Adelaide Strikers",
+    "role": "AR",
+    "squad_number": 3,
+    "team_code": "MTADE2",
+    "efppm": 50.0,
+    "pid": "ci:438563"
+  },
+  {
+    "id": 12384,
+    "name": "Haris Rauf",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 4,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:1161606"
+  },
+  {
+    "id": 12385,
+    "name": "Harjas Singh",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:harjas-singh"
+  },
+  {
+    "id": 12386,
+    "name": "Mackenzie Harvey",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:mackenzie-harvey"
+  },
+  {
+    "id": 12387,
+    "name": "Thomas Kelly",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:thomas-kelly"
+  },
+  {
+    "id": 12388,
+    "name": "Nathan McAndrew",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:785323"
+  },
+  {
+    "id": 12389,
+    "name": "Harry Nielsen",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:713195"
+  },
+  {
+    "id": 12390,
+    "name": "Mitchell Perry",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:mitchell-perry"
+  },
+  {
+    "id": 12391,
+    "name": "Lloyd Pope",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 11,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:lloyd-pope"
+  },
+  {
+    "id": 12392,
+    "name": "Jason Sangha",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 12,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:jason-sangha"
+  },
+  {
+    "id": 12393,
+    "name": "Liam Scott",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 13,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:1076376"
+  },
+  {
+    "id": 12394,
+    "name": "Matthew Short",
+    "country": "Adelaide Strikers",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:605575"
+  },
+  {
+    "id": 12395,
+    "name": "Ben Stokes",
+    "country": "Adelaide Strikers",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "MTADE2",
+    "efppm": 50.0,
+    "pid": "uncapped:ben-stokes"
+  },
+  {
+    "id": 12396,
+    "name": "Tom Straker",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 16,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "uncapped:tom-straker"
+  },
+  {
+    "id": 12397,
+    "name": "Henry Thornton",
+    "country": "Adelaide Strikers",
+    "role": "BOWL",
+    "squad_number": 17,
+    "team_code": "MTADE2",
+    "efppm": 45.0,
+    "pid": "ci:837611"
+  },
+  {
+    "id": 12398,
+    "name": "Jerrssis Wadia",
+    "country": "Adelaide Strikers",
+    "role": "AR",
+    "squad_number": 18,
+    "team_code": "MTADE2",
+    "efppm": 50.0,
+    "pid": "ci:1499149"
+  },
+  {
+    "id": 12399,
+    "name": "Marcus Bean",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:1469223"
+  },
+  {
+    "id": 12400,
+    "name": "Iain Carlisle",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "uncapped:iain-carlisle"
+  },
+  {
+    "id": 12401,
+    "name": "Nikhil Chaudhary",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:1079380"
+  },
+  {
+    "id": 12402,
+    "name": "Tim David",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:892749"
+  },
+  {
+    "id": 12403,
+    "name": "Nathan Ellis",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:826915"
+  },
+  {
+    "id": 12404,
+    "name": "Cameron Gannon",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:326635"
+  },
+  {
+    "id": 12405,
+    "name": "Nick Hobson",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:779929"
+  },
+  {
+    "id": 12406,
+    "name": "Shai Hope",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:581379"
+  },
+  {
+    "id": 12407,
+    "name": "Ben McDermott",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:603410"
+  },
+  {
+    "id": 12408,
+    "name": "Riley Meredith",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:961713"
+  },
+  {
+    "id": 12409,
+    "name": "Mitchell Owen",
+    "country": "Hobart Hurricanes",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "MTHOB2",
+    "efppm": 50.0,
+    "pid": "ci:1213979"
+  },
+  {
+    "id": 12410,
+    "name": "Will Prestwidge",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "uncapped:will-prestwidge"
+  },
+  {
+    "id": 12411,
+    "name": "Rishad Hossain",
+    "country": "Hobart Hurricanes",
+    "role": "AR",
+    "squad_number": 13,
+    "team_code": "MTHOB2",
+    "efppm": 50.0,
+    "pid": "ci:1139523"
+  },
+  {
+    "id": 12412,
+    "name": "Billy Stanlake",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:533042"
+  },
+  {
+    "id": 12413,
+    "name": "Tim Ward",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 15,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "uncapped:tim-ward"
+  },
+  {
+    "id": 12414,
+    "name": "Jake Weatherald",
+    "country": "Hobart Hurricanes",
+    "role": "BAT",
+    "squad_number": 16,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:781285"
+  },
+  {
+    "id": 12415,
+    "name": "Beau Webster",
+    "country": "Hobart Hurricanes",
+    "role": "AR",
+    "squad_number": 17,
+    "team_code": "MTHOB2",
+    "efppm": 50.0,
+    "pid": "uncapped:beau-webster"
+  },
+  {
+    "id": 12416,
+    "name": "Adam Zampa",
+    "country": "Hobart Hurricanes",
+    "role": "BOWL",
+    "squad_number": 18,
+    "team_code": "MTHOB2",
+    "efppm": 45.0,
+    "pid": "ci:379504"
+  },
+  {
+    "id": 12417,
+    "name": "Finn Allen",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:959759"
+  },
+  {
+    "id": 12418,
+    "name": "Austin Anlezark",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 2,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "uncapped:austin-anlezark"
+  },
+  {
+    "id": 12419,
+    "name": "Hilton Cartwright",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:557295"
+  },
+  {
+    "id": 12420,
+    "name": "Sam Harper",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:772361"
+  },
+  {
+    "id": 12421,
+    "name": "Liam Hatcher",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 5,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:901155"
+  },
+  {
+    "id": 12422,
+    "name": "Blake Macdonald",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:939091"
+  },
+  {
+    "id": 12423,
+    "name": "Glenn Maxwell",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:325026"
+  },
+  {
+    "id": 12424,
+    "name": "Todd Murphy",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "uncapped:todd-murphy"
+  },
+  {
+    "id": 12425,
+    "name": "Craig Overton",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:464626"
+  },
+  {
+    "id": 12426,
+    "name": "Jamie Overton",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:510530"
+  },
+  {
+    "id": 12427,
+    "name": "Thomas Rogers",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:627627"
+  },
+  {
+    "id": 12428,
+    "name": "Peter Siddle",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:7898"
+  },
+  {
+    "id": 12429,
+    "name": "Matthew Spoors",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:1062334"
+  },
+  {
+    "id": 12430,
+    "name": "Mitchell Swepson",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:590326"
+  },
+  {
+    "id": 12431,
+    "name": "Paul Walter",
+    "country": "Melbourne Stars",
+    "role": "AR",
+    "squad_number": 15,
+    "team_code": "MTMEL4",
+    "efppm": 50.0,
+    "pid": "ci:909225"
+  },
+  {
+    "id": 12432,
+    "name": "Tom Whitney",
+    "country": "Melbourne Stars",
+    "role": "BOWL",
+    "squad_number": 16,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "ci:1295847"
+  },
+  {
+    "id": 12433,
+    "name": "Macalister Wright",
+    "country": "Melbourne Stars",
+    "role": "BAT",
+    "squad_number": 17,
+    "team_code": "MTMEL4",
+    "efppm": 45.0,
+    "pid": "uncapped:macalister-wright"
+  },
+  {
+    "id": 12434,
+    "name": "Harshitha Samarawickrama",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 1,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:557839"
+  },
+  {
+    "id": 12435,
+    "name": "Chamari Athapaththu",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 2,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:318853"
+  },
+  {
+    "id": 12436,
+    "name": "Nilakshika Silva",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 3,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:557764"
+  },
+  {
+    "id": 12437,
+    "name": "Kavisha Dilhari",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 4,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:923703"
+  },
+  {
+    "id": 12438,
+    "name": "Imesha Dulani",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 5,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:924291"
+  },
+  {
+    "id": 12439,
+    "name": "Vishmi Gunaratne",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 6,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:1290105"
+  },
+  {
+    "id": 12440,
+    "name": "Kawya Kavindi",
+    "country": "Sri Lanka Women",
+    "role": "BOWL",
+    "squad_number": 7,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:1371878"
+  },
+  {
+    "id": 12441,
+    "name": "Sugandika Kumari",
+    "country": "Sri Lanka Women",
+    "role": "BOWL",
+    "squad_number": 8,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:631609"
+  },
+  {
+    "id": 12442,
+    "name": "Malki Madara",
+    "country": "Sri Lanka Women",
+    "role": "BOWL",
+    "squad_number": 9,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:1371669"
+  },
+  {
+    "id": 12443,
+    "name": "Nimasha Meepage",
+    "country": "Sri Lanka Women",
+    "role": "BOWL",
+    "squad_number": 10,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:318759"
+  },
+  {
+    "id": 12444,
+    "name": "Hasini Perera",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 11,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:54850"
+  },
+  {
+    "id": 12445,
+    "name": "Sathya Sandeepani",
+    "country": "Sri Lanka Women",
+    "role": "AR",
+    "squad_number": 12,
+    "team_code": "WOSRI",
+    "efppm": 50.0,
+    "pid": "ci:683445"
+  },
+  {
+    "id": 12446,
+    "name": "Kaushini Nuthyangana",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "ci:1321016"
+  },
+  {
+    "id": 12447,
+    "name": "Tharuka Shehani",
+    "country": "Sri Lanka Women",
+    "role": "BAT",
+    "squad_number": 14,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "uncapped:tharuka-shehani"
+  },
+  {
+    "id": 12448,
+    "name": "Chethana Vimukthi",
+    "country": "Sri Lanka Women",
+    "role": "BOWL",
+    "squad_number": 15,
+    "team_code": "WOSRI",
+    "efppm": 45.0,
+    "pid": "uncapped:chethana-vimukthi"
+  },
+  {
+    "id": 12449,
+    "name": "Sophie Molineux",
+    "country": "Australia Women",
+    "role": "BOWL",
+    "squad_number": 1,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:944373"
+  },
+  {
+    "id": 12450,
+    "name": "Ashleigh Gardner",
+    "country": "Australia Women",
+    "role": "AR",
+    "squad_number": 2,
+    "team_code": "WOAUS2",
+    "efppm": 50.0,
+    "pid": "ci:858809"
+  },
+  {
+    "id": 12451,
+    "name": "Tahlia McGrath",
+    "country": "Australia Women",
+    "role": "AR",
+    "squad_number": 3,
+    "team_code": "WOAUS2",
+    "efppm": 50.0,
+    "pid": "ci:381311"
+  },
+  {
+    "id": 12452,
+    "name": "Kim Garth",
+    "country": "Australia Women",
+    "role": "AR",
+    "squad_number": 4,
+    "team_code": "WOAUS2",
+    "efppm": 50.0,
+    "pid": "ci:418423"
+  },
+  {
+    "id": 12453,
+    "name": "Lucy Hamilton",
+    "country": "Australia Women",
+    "role": "AR",
+    "squad_number": 5,
+    "team_code": "WOAUS2",
+    "efppm": 50.0,
+    "pid": "ci:1343643"
+  },
+  {
+    "id": 12454,
+    "name": "Alana King",
+    "country": "Australia Women",
+    "role": "BOWL",
+    "squad_number": 6,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:944393"
+  },
+  {
+    "id": 12455,
+    "name": "Charli Knott",
+    "country": "Australia Women",
+    "role": "BAT",
+    "squad_number": 7,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:1164537"
+  },
+  {
+    "id": 12456,
+    "name": "Anika Learoyd",
+    "country": "Australia Women",
+    "role": "BAT",
+    "squad_number": 8,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:1231570"
+  },
+  {
+    "id": 12457,
+    "name": "Phoebe Litchfield",
+    "country": "Australia Women",
+    "role": "BAT",
+    "squad_number": 9,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:1176132"
+  },
+  {
+    "id": 12458,
+    "name": "Beth Mooney",
+    "country": "Australia Women",
+    "role": "BAT",
+    "squad_number": 10,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:381258"
+  },
+  {
+    "id": 12459,
+    "name": "Ellyse Perry",
+    "country": "Australia Women",
+    "role": "AR",
+    "squad_number": 11,
+    "team_code": "WOAUS2",
+    "efppm": 50.0,
+    "pid": "ci:275487"
+  },
+  {
+    "id": 12460,
+    "name": "Megan Schutt",
+    "country": "Australia Women",
+    "role": "BOWL",
+    "squad_number": 12,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:420314"
+  },
+  {
+    "id": 12461,
+    "name": "Georgia Voll",
+    "country": "Australia Women",
+    "role": "BAT",
+    "squad_number": 13,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:1215360"
+  },
+  {
+    "id": 12462,
+    "name": "Georgia Wareham",
+    "country": "Australia Women",
+    "role": "BOWL",
+    "squad_number": 14,
+    "team_code": "WOAUS2",
+    "efppm": 45.0,
+    "pid": "ci:946057"
   }
 ]

@@ -1,6 +1,6 @@
 {
  "anchor": "cricinfo_id (ci:); cs:/uncapped: fallback; cricsheet_id derived from crosswalk",
- "count": 1207,
+ "count": 1294,
  "players": {
   "ci:597806": {
    "aliases": [
@@ -294,7 +294,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "381258",
    "cricsheet_id": "52d1dbc8",
@@ -315,7 +316,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1215360",
    "cricsheet_id": "5c30d455",
@@ -336,7 +338,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1176132",
    "cricsheet_id": "4e6ef14f",
@@ -358,7 +361,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "275487",
    "cricsheet_id": "be150fc8",
@@ -379,7 +383,8 @@
     "Women's T20 WC 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "381311",
    "cricsheet_id": "ca5acfa4",
@@ -402,7 +407,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "858809",
    "cricsheet_id": "bc969efb",
@@ -443,7 +449,8 @@
     "Women's T20 WC 2026",
     "The Hundred Women's Competition 2026",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "944373",
    "cricsheet_id": "99e23670",
@@ -465,7 +472,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "946057",
    "cricsheet_id": "f0b4e47d",
@@ -487,7 +495,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "944393",
    "cricsheet_id": "83558266",
@@ -507,7 +516,8 @@
     "Women's T20 WC 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "420314",
    "cricsheet_id": "17608a6f",
@@ -571,7 +581,8 @@
     "The Hundred Women's Competition 2026",
     "Bangladesh Women tour of Australia 2026 (ODI)",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "418423",
    "cricsheet_id": "0b69a844",
@@ -590,7 +601,8 @@
    "tours": [
     "Women's T20 WC 2026",
     "New Zealand Women tour of Australia 2026 (T20I)",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1343643",
    "cricsheet_id": "c347ffe6",
@@ -2014,7 +2026,8 @@
    ],
    "tours": [
     "Women's T20 WC 2026",
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "318853",
    "cricsheet_id": "ac56b5a7",
@@ -2033,7 +2046,8 @@
     "vishmi gunaratne"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1290105",
    "cricsheet_id": "9e866b59",
@@ -2049,7 +2063,8 @@
     "hasini perera"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "54850",
    "cricsheet_id": "dbd79036",
@@ -2064,7 +2079,8 @@
     "harshitha samarawickrama"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "557839",
    "cricsheet_id": "85021bcd",
@@ -2080,7 +2096,8 @@
     "imesha dulani witharana"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "924291",
    "cricsheet_id": "a2c23f31",
@@ -2097,7 +2114,8 @@
     "wk dilhari"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "923703",
    "cricsheet_id": "c34a15e6",
@@ -2113,7 +2131,8 @@
     "nnd de silva"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "557764",
    "cricsheet_id": "f0b4294e",
@@ -2146,7 +2165,8 @@
     "sugandika kumari"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "631609",
    "cricsheet_id": "b55fb828",
@@ -2162,7 +2182,8 @@
     "palle kankanamage malki madara"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1371669",
    "cricsheet_id": "ecbcfef6",
@@ -2179,7 +2200,8 @@
     "nimasha meepage"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "318759",
    "cricsheet_id": "07485bb9",
@@ -2196,7 +2218,8 @@
     "kaushini nuthyangana"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1321016",
    "cricsheet_id": "ec691a5b",
@@ -2226,7 +2249,8 @@
     "kawya kavindi"
    ],
    "tours": [
-    "Women's T20 WC 2026"
+    "Women's T20 WC 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "cricinfo_id": "1371878",
    "cricsheet_id": "2fa916b3",
@@ -3190,7 +3214,8 @@
     "The Hundred Men's Competition 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "272450",
    "cricsheet_id": "3d8feaf8",
@@ -3230,7 +3255,8 @@
    "tours": [
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (ODI)"
+    "England tour of Australia 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1210488",
    "cricsheet_id": "fe366f34",
@@ -3250,7 +3276,8 @@
    "tours": [
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (ODI)"
+    "England tour of Australia 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "722303",
    "cricsheet_id": "218d4d78",
@@ -3271,7 +3298,8 @@
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "The Hundred Men's Competition 2026",
     "European T20 Premier League 2026",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "892749",
    "cricsheet_id": "f1f99156",
@@ -3291,7 +3319,8 @@
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
     "Caribbean Premier League 2026",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1079380",
    "cricsheet_id": "1f84183a",
@@ -3310,7 +3339,8 @@
    "tours": [
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1295851",
    "cricsheet_id": "5cdf8304",
@@ -3329,7 +3359,8 @@
     "Major League Cricket 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1050545",
    "cricsheet_id": "3b53243a",
@@ -3347,7 +3378,8 @@
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "The Hundred Men's Competition 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "826915",
    "cricsheet_id": "9eb1455b",
@@ -3367,7 +3399,8 @@
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "Australia tour of South Africa 2026/27 (ODI)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1123718",
    "cricsheet_id": "83c3e8e3",
@@ -3388,7 +3421,8 @@
     "The Hundred Men's Competition 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "379504",
    "cricsheet_id": "14f96089",
@@ -3426,7 +3460,8 @@
    ],
    "tours": [
     "Australia tour of Bangladesh 2026 (Men T20I)",
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1124283",
    "cricsheet_id": "d405c0d5",
@@ -3437,10 +3472,12 @@
   },
   "ci:1124282": {
    "aliases": [
-    "josh philippe"
+    "josh philippe",
+    "joshua ryan philippe"
    ],
    "tours": [
-    "Australia tour of Bangladesh 2026 (Men T20I)"
+    "Australia tour of Bangladesh 2026 (Men T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1124282",
    "cricsheet_id": "39086549",
@@ -3455,7 +3492,8 @@
     "mp kuhnemann"
    ],
    "tours": [
-    "Australia tour of Bangladesh 2026 (Men T20I)"
+    "Australia tour of Bangladesh 2026 (Men T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "774219",
    "cricsheet_id": "7b953689",
@@ -3470,7 +3508,8 @@
     "riley patrick meredith"
    ],
    "tours": [
-    "Australia tour of Bangladesh 2026 (Men T20I)"
+    "Australia tour of Bangladesh 2026 (Men T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "961713",
    "cricsheet_id": "64775749",
@@ -3600,7 +3639,8 @@
    "tours": [
     "Australia tour of Bangladesh 2026 (Men T20I)",
     "Asian Games 2026",
-    "Bangladesh tour of South Africa 2026 (ODI)"
+    "Bangladesh tour of South Africa 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1139523",
    "cricsheet_id": "5935d694",
@@ -3649,7 +3689,8 @@
     "The Hundred Men's Competition 2026",
     "Asian Games 2026",
     "International League T20 2026",
-    "Bangladesh tour of South Africa 2026 (ODI)"
+    "Bangladesh tour of South Africa 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "330902",
    "cricsheet_id": "0a8fce53",
@@ -3904,7 +3945,8 @@
    "tours": [
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "277912",
    "cricsheet_id": "a818c1be",
@@ -4039,7 +4081,8 @@
    "tours": [
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1213979",
    "cricsheet_id": "f2c936d7",
@@ -4078,7 +4121,8 @@
    ],
    "tours": [
     "Major League Cricket 2026",
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "267192",
    "cricsheet_id": "30a45b23",
@@ -4097,7 +4141,8 @@
    ],
    "tours": [
     "Major League Cricket 2026",
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "325026",
    "cricsheet_id": "b681e71e",
@@ -4118,7 +4163,8 @@
     "Major League Cricket 2026",
     "New Zealand vs West Indies Men's ODI 2026",
     "European T20 Premier League 2026",
-    "India tour of New Zealand 2026 (ODI)"
+    "India tour of New Zealand 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "438563",
    "cricsheet_id": "7fa12533",
@@ -4203,7 +4249,8 @@
     "bj dwarshuis"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "679567",
    "cricsheet_id": "e1b9f3a9",
@@ -4261,7 +4308,8 @@
    "tours": [
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "493773",
    "cricsheet_id": "2f9d0389",
@@ -4281,7 +4329,8 @@
     "Major League Cricket 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1088610",
    "cricsheet_id": "f787e0eb",
@@ -4648,7 +4697,8 @@
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
     "India tour of New Zealand 2026 (T20I)",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "959759",
    "cricsheet_id": "bf74b130",
@@ -4666,7 +4716,8 @@
    ],
    "tours": [
     "Major League Cricket 2026",
-    "The Hundred Men's Competition 2026"
+    "The Hundred Men's Competition 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "605575",
    "cricsheet_id": "a90e53ec",
@@ -4791,7 +4842,8 @@
     "haris rauf"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1161606",
    "cricsheet_id": "24bb1c2f",
@@ -4807,7 +4859,8 @@
     "brody l couch"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1219972",
    "cricsheet_id": "be69e09d",
@@ -4838,7 +4891,8 @@
    "tours": [
     "Major League Cricket 2026",
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (ODI)"
+    "England tour of Australia 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1418371",
    "cricsheet_id": "9c8448ba",
@@ -4854,7 +4908,8 @@
     "pm siddle"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "7898",
    "cricsheet_id": "bd93fea4",
@@ -4916,7 +4971,8 @@
     "Major League Cricket 2026",
     "The Hundred Men's Competition 2026",
     "Caribbean Premier League 2026",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "625964",
    "cricsheet_id": "4663bd23",
@@ -4954,7 +5010,8 @@
    ],
    "tours": [
     "Major League Cricket 2026",
-    "Caribbean Premier League 2026"
+    "Caribbean Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1290929",
    "cricsheet_id": "5d664346",
@@ -5044,7 +5101,8 @@
     "tanveer singh sangha"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1170471",
    "cricsheet_id": "52c952d9",
@@ -5060,7 +5118,8 @@
     "cj gannon"
    ],
    "tours": [
-    "Major League Cricket 2026"
+    "Major League Cricket 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "326635",
    "cricsheet_id": "519c30cb",
@@ -6820,7 +6879,8 @@
     "New Zealand vs West Indies Men's ODI 2026",
     "European T20 Premier League 2026",
     "India tour of New Zealand 2026 (ODI)",
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "326968",
    "cricsheet_id": "e38bce7a",
@@ -7686,7 +7746,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "603410",
    "cricsheet_id": "c41043e6",
@@ -8123,7 +8184,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "Caribbean Premier League 2026"
+    "Caribbean Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "826901",
    "cricsheet_id": "caf69bf7",
@@ -8359,7 +8421,8 @@
     "christopher austin lynn"
    ],
    "tours": [
-    "Lanka Premier League 2026"
+    "Lanka Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "326637",
    "cricsheet_id": "45eda7c8",
@@ -8525,7 +8588,8 @@
    ],
    "tours": [
     "Lanka Premier League 2026",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "772361",
    "cricsheet_id": "a756e61a",
@@ -9011,7 +9075,8 @@
    ],
    "tours": [
     "The Hundred Men's Competition 2026",
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "550235",
    "cricsheet_id": "e86754b2",
@@ -9148,7 +9213,8 @@
     "zak crawley"
    ],
    "tours": [
-    "The Hundred Men's Competition 2026"
+    "The Hundred Men's Competition 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "665053",
    "cricsheet_id": "922e1b19",
@@ -9429,7 +9495,8 @@
    "tours": [
     "The Hundred Men's Competition 2026",
     "European T20 Premier League 2026",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "288992",
    "cricsheet_id": "ffe699c0",
@@ -9593,10 +9660,12 @@
   },
   "ci:1152986": {
    "aliases": [
+    "jafer ali chohan",
     "jafer chohan"
    ],
    "tours": [
-    "The Hundred Men's Competition 2026"
+    "The Hundred Men's Competition 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "1152986",
    "cricsheet_id": "58be5e46",
@@ -9640,11 +9709,13 @@
   "ci:297433": {
    "aliases": [
     "jm bairstow",
+    "jonathan marc bairstow",
     "jonny bairstow"
    ],
    "tours": [
     "The Hundred Men's Competition 2026",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "297433",
    "cricsheet_id": "abb83e27",
@@ -9735,7 +9806,8 @@
     "Sri Lanka tour of England 2026 (ODI)",
     "Sri Lanka tour of England 2026 (T20I)",
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "510530",
    "cricsheet_id": "59559bc2",
@@ -9856,7 +9928,8 @@
    ],
    "tours": [
     "The Hundred Men's Competition 2026",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "909225",
    "cricsheet_id": "57590dbb",
@@ -10138,7 +10211,8 @@
     "sw billings"
    ],
    "tours": [
-    "The Hundred Men's Competition 2026"
+    "The Hundred Men's Competition 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "297628",
    "cricsheet_id": "c16d4035",
@@ -10187,7 +10261,8 @@
    ],
    "tours": [
     "The Hundred Men's Competition 2026",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "464626",
    "cricsheet_id": "e9987a94",
@@ -10249,13 +10324,15 @@
   },
   "ci:562281": {
    "aliases": [
-    "aneurin donald"
+    "aneurin donald",
+    "aneurin henry thomas donald"
    ],
    "tours": [
     "The Hundred Men's Competition 2026",
     "European T20 Premier League 2026",
     "England tour of Australia 2026 (T20I)",
-    "International League T20 2026"
+    "International League T20 2026",
+    "Big Bash League 2026-27"
    ],
    "cricinfo_id": "562281",
    "cricsheet_id": "72918338",
@@ -12645,7 +12722,8 @@
     "christopher james green"
    ],
    "tours": [
-    "Caribbean Premier League 2026"
+    "Caribbean Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "display": "Chris Green",
    "cricinfo_id": "787073",
@@ -13033,7 +13111,8 @@
     "Caribbean Premier League 2026",
     "New Zealand vs West Indies Men's ODI 2026",
     "West Indies tour of India 2026 (ODI)",
-    "West Indies tour of India 2026 (T20I)"
+    "West Indies tour of India 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "display": "Shai Hope",
    "cricinfo_id": "581379",
@@ -13270,7 +13349,8 @@
     "benjamin andrew davey manenti"
    ],
    "tours": [
-    "European T20 Premier League 2026"
+    "European T20 Premier League 2026",
+    "Big Bash League 2026-27"
    ],
    "display": "Ben Manenti",
    "cricinfo_id": "1065115",
@@ -15326,7 +15406,8 @@
    ],
    "tours": [
     "Australia tour of South Africa 2026/27 (ODI)",
-    "England tour of Australia 2026 (ODI)"
+    "England tour of Australia 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "display": "Alex Carey",
    "draft_id": 11106,
@@ -15373,17 +15454,6 @@
    "cricsheet_id": "12b610c2",
    "espn_id": "530011",
    "draft_id": 11113,
-   "auction_id": null
-  },
-  "uncapped:billy-stanlake": {
-   "aliases": [
-    "billy stanlake"
-   ],
-   "tours": [
-    "Australia tour of South Africa 2026/27 (ODI)"
-   ],
-   "display": "Billy Stanlake",
-   "draft_id": 11118,
    "auction_id": null
   },
   "ci:311592": {
@@ -16781,10 +16851,12 @@
   },
   "ci:1410577": {
    "aliases": [
-    "bevon jacobs"
+    "bevon jacobs",
+    "bevon john jacobs"
    ],
    "tours": [
-    "India tour of New Zealand 2026 (T20I)"
+    "India tour of New Zealand 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "display": "Bevon Jacobs",
    "cricinfo_id": "1410577",
@@ -17216,7 +17288,8 @@
     "anika learoyd"
    ],
    "tours": [
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "display": "Anika Learoyd",
    "draft_id": 11656,
@@ -17489,7 +17562,8 @@
     "cr knott"
    ],
    "tours": [
-    "Womens Big Bash League 2026"
+    "Womens Big Bash League 2026",
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
    ],
    "display": "Charli Knott",
    "draft_id": 11699,
@@ -18153,7 +18227,8 @@
    ],
    "tours": [
     "England tour of Australia 2026 (ODI)",
-    "England tour of Australia 2026 (T20I)"
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
    ],
    "display": "Mahli Beardman",
    "cricinfo_id": "1393948",
@@ -18169,7 +18244,8 @@
     "liam scott"
    ],
    "tours": [
-    "England tour of Australia 2026 (ODI)"
+    "England tour of Australia 2026 (ODI)",
+    "Big Bash League 2026-27"
    ],
    "display": "Liam Scott",
    "cricinfo_id": "1076376",
@@ -18179,28 +18255,6 @@
    "auction_id": null,
    "cricbuzz_id": "15143",
    "cricbuzz_tier": 1
-  },
-  "uncapped:jake-fraser-mcgurk": {
-   "aliases": [
-    "jake fraser mcgurk"
-   ],
-   "tours": [
-    "England tour of Australia 2026 (T20I)"
-   ],
-   "display": "Jake Fraser-McGurk",
-   "draft_id": 11793,
-   "auction_id": null
-  },
-  "uncapped:lachlan-shaw": {
-   "aliases": [
-    "lachlan shaw"
-   ],
-   "tours": [
-    "England tour of Australia 2026 (T20I)"
-   ],
-   "display": "Lachlan Shaw",
-   "draft_id": 11797,
-   "auction_id": null
   },
   "uncapped:eddie-jack": {
    "aliases": [
@@ -19851,6 +19905,1215 @@
    "cricsheet_id": "eadc8924",
    "espn_id": "960867",
    "draft_id": 12278,
+   "auction_id": null
+  },
+  "uncapped:michael-archer": {
+   "aliases": [
+    "michael archer"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Michael Archer",
+   "draft_id": 12290,
+   "auction_id": null
+  },
+  "ci:272477": {
+   "aliases": [
+    "jason behrendorff"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jason Behrendorff",
+   "cricinfo_id": "272477",
+   "cricsheet_id": "4933f499",
+   "espn_id": "272477",
+   "draft_id": 12292,
+   "auction_id": null
+  },
+  "ci:1223047": {
+   "aliases": [
+    "josh brown",
+    "joshua shane casson brown"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Josh Brown",
+   "cricinfo_id": "1223047",
+   "cricsheet_id": "647e7d44",
+   "espn_id": "1223047",
+   "draft_id": 12294,
+   "auction_id": null
+  },
+  "ci:1357423": {
+   "aliases": [
+    "harry dixon",
+    "harry thomas dixon"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harry Dixon",
+   "cricinfo_id": "1357423",
+   "cricsheet_id": "ecbad6c6",
+   "espn_id": "1357423",
+   "draft_id": 12295,
+   "auction_id": null
+  },
+  "ci:931603": {
+   "aliases": [
+    "brendan doggett",
+    "brendan james doggett"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Brendan Doggett",
+   "cricinfo_id": "931603",
+   "cricsheet_id": "898e628d",
+   "espn_id": "931603",
+   "draft_id": 12296,
+   "auction_id": null
+  },
+  "uncapped:sam-elliott": {
+   "aliases": [
+    "sam elliott"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Sam Elliott",
+   "draft_id": 12297,
+   "auction_id": null
+  },
+  "ci:1168049": {
+   "aliases": [
+    "jake fraser mcgurk",
+    "jake matthew fraser mcgurk"
+   ],
+   "tours": [
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jake Fraser-McGurk",
+   "draft_id": 11793,
+   "auction_id": null,
+   "cricinfo_id": "1168049",
+   "cricsheet_id": "9b6e1b3f",
+   "espn_id": "1168049"
+  },
+  "ci:1446921": {
+   "aliases": [
+    "matt hennig",
+    "matthew ross hennig"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Matt Hennig",
+   "cricinfo_id": "1446921",
+   "cricsheet_id": "7a19c125",
+   "espn_id": "1446921",
+   "draft_id": 12299,
+   "auction_id": null
+  },
+  "ci:834741": {
+   "aliases": [
+    "caleb jewell"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Caleb Jewell",
+   "cricinfo_id": "834741",
+   "cricsheet_id": "806c4e58",
+   "espn_id": "834741",
+   "draft_id": 12300,
+   "auction_id": null
+  },
+  "ci:627627": {
+   "aliases": [
+    "thomas rogers",
+    "thomas stewart rogers",
+    "tom rogers"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tom Rogers",
+   "cricinfo_id": "627627",
+   "cricsheet_id": "1b04e02b",
+   "espn_id": "627627",
+   "draft_id": 12305,
+   "auction_id": null
+  },
+  "ci:1446918": {
+   "aliases": [
+    "callum james stow",
+    "callum stow"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Callum Stow",
+   "cricinfo_id": "1446918",
+   "cricsheet_id": "3f9ec1d2",
+   "espn_id": "1446918",
+   "draft_id": 12306,
+   "auction_id": null
+  },
+  "ci:1076722": {
+   "aliases": [
+    "will sutherland",
+    "william james sutherland"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Will Sutherland",
+   "cricinfo_id": "1076722",
+   "cricsheet_id": "bc2d4f2e",
+   "espn_id": "1076722",
+   "draft_id": 12307,
+   "auction_id": null
+  },
+  "ci:505120": {
+   "aliases": [
+    "ashton agar",
+    "ashton charles agar"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Ashton Agar",
+   "cricinfo_id": "505120",
+   "cricsheet_id": "a2421394",
+   "espn_id": "505120",
+   "draft_id": 12308,
+   "auction_id": null,
+   "cricbuzz_id": "8508",
+   "cricbuzz_tier": 1
+  },
+  "ci:1334874": {
+   "aliases": [
+    "joel curtis",
+    "joel l curtis"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Joel Curtis",
+   "cricinfo_id": "1334874",
+   "cricsheet_id": "a4349861",
+   "espn_id": "1334874",
+   "draft_id": 12313,
+   "auction_id": null,
+   "cricbuzz_id": "52502",
+   "cricbuzz_tier": 1
+  },
+  "uncapped:albert-esterhuysen": {
+   "aliases": [
+    "albert esterhuysen"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Albert Esterhuysen",
+   "draft_id": 12315,
+   "auction_id": null
+  },
+  "ci:1168687": {
+   "aliases": [
+    "sam fanning"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Sam Fanning",
+   "cricinfo_id": "1168687",
+   "cricsheet_id": "a9d2dab9",
+   "espn_id": "1168687",
+   "draft_id": 12316,
+   "auction_id": null
+  },
+  "ci:859899": {
+   "aliases": [
+    "calvin grant harrison",
+    "calvin harrison",
+    "cg harrison"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Calvin Harrison",
+   "cricinfo_id": "859899",
+   "cricsheet_id": "f655d740",
+   "espn_id": "859899",
+   "draft_id": 12318,
+   "auction_id": null,
+   "cricbuzz_id": "18415",
+   "cricbuzz_tier": 9
+  },
+  "ci:1503855": {
+   "aliases": [
+    "will malajczuk"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Will Malajczuk",
+   "cricinfo_id": "1503855",
+   "cricsheet_id": "2d695f1c",
+   "espn_id": "1503855",
+   "draft_id": 12319,
+   "auction_id": null
+  },
+  "ci:1125317": {
+   "aliases": [
+    "lance morris",
+    "lance richard thomas morris"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lance Morris",
+   "cricinfo_id": "1125317",
+   "cricsheet_id": "b08e58e2",
+   "espn_id": "1125317",
+   "draft_id": 12321,
+   "auction_id": null
+  },
+  "ci:501012": {
+   "aliases": [
+    "joel paris"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Joel Paris",
+   "cricinfo_id": "501012",
+   "cricsheet_id": "7c8f533d",
+   "espn_id": "501012",
+   "draft_id": 12322,
+   "auction_id": null
+  },
+  "ci:774223": {
+   "aliases": [
+    "jhye avon richardson",
+    "jhye richardson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jhye Richardson",
+   "cricinfo_id": "774223",
+   "cricsheet_id": "1ee08e9a",
+   "espn_id": "774223",
+   "draft_id": 12323,
+   "auction_id": null
+  },
+  "ci:500268": {
+   "aliases": [
+    "ashton james turner",
+    "ashton turner"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Ashton Turner",
+   "cricinfo_id": "500268",
+   "cricsheet_id": "ff1e12a0",
+   "espn_id": "500268",
+   "draft_id": 12324,
+   "auction_id": null,
+   "cricbuzz_id": "8506",
+   "cricbuzz_tier": 1
+  },
+  "uncapped:corey-wasley": {
+   "aliases": [
+    "corey wasley"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Corey Wasley",
+   "draft_id": 12325,
+   "auction_id": null
+  },
+  "ci:1356604": {
+   "aliases": [
+    "thomas balkin",
+    "thomas h balkin"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Thomas Balkin",
+   "cricinfo_id": "1356604",
+   "cricsheet_id": "61c4f340",
+   "espn_id": "1356604",
+   "draft_id": 12326,
+   "auction_id": null
+  },
+  "ci:1088608": {
+   "aliases": [
+    "max arthur bryant",
+    "max bryant"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Max Bryant",
+   "cricinfo_id": "1088608",
+   "cricsheet_id": "f32012f4",
+   "espn_id": "1088608",
+   "draft_id": 12328,
+   "auction_id": null
+  },
+  "ci:1170468": {
+   "aliases": [
+    "lachlan hearne"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lachlan Hearne",
+   "cricinfo_id": "1170468",
+   "cricsheet_id": "7f2163a0",
+   "espn_id": "1170468",
+   "draft_id": 12330,
+   "auction_id": null
+  },
+  "ci:215155": {
+   "aliases": [
+    "usman khawaja",
+    "usman tariq khawaja"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Usman Khawaja",
+   "cricinfo_id": "215155",
+   "cricsheet_id": "331ea488",
+   "espn_id": "215155",
+   "draft_id": 12333,
+   "auction_id": null
+  },
+  "ci:787987": {
+   "aliases": [
+    "marnus labuschagne"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Marnus Labuschagne",
+   "cricinfo_id": "787987",
+   "cricsheet_id": "fa433be6",
+   "espn_id": "787987",
+   "draft_id": 12335,
+   "auction_id": null
+  },
+  "ci:1124290": {
+   "aliases": [
+    "nathan a mcsweeney",
+    "nathan mcsweeney"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Nathan McSweeney",
+   "cricinfo_id": "1124290",
+   "cricsheet_id": "e94d2d50",
+   "espn_id": "1124290",
+   "draft_id": 12336,
+   "auction_id": null
+  },
+  "ci:376169": {
+   "aliases": [
+    "michael neser"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Michael Neser",
+   "cricinfo_id": "376169",
+   "cricsheet_id": "0164b064",
+   "espn_id": "376169",
+   "draft_id": 12337,
+   "auction_id": null
+  },
+  "uncapped:oli-patterson": {
+   "aliases": [
+    "oli patterson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Oli Patterson",
+   "draft_id": 12338,
+   "auction_id": null
+  },
+  "ci:444970": {
+   "aliases": [
+    "james john peirson",
+    "jimmy peirson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jimmy Peirson",
+   "cricinfo_id": "444970",
+   "cricsheet_id": "2b55c3b4",
+   "espn_id": "444970",
+   "draft_id": 12339,
+   "auction_id": null
+  },
+  "ci:499660": {
+   "aliases": [
+    "gurinder sandhu",
+    "gurinder singh sandhu"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Gurinder Sandhu",
+   "cricinfo_id": "499660",
+   "cricsheet_id": "1558d83b",
+   "espn_id": "499660",
+   "draft_id": 12342,
+   "auction_id": null
+  },
+  "ci:1357426": {
+   "aliases": [
+    "callum andrew vidler",
+    "callum vidler"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Callum Vidler",
+   "cricinfo_id": "1357426",
+   "cricsheet_id": "4332744d",
+   "espn_id": "1357426",
+   "draft_id": 12343,
+   "auction_id": null
+  },
+  "ci:1356603": {
+   "aliases": [
+    "hugh d weibgen",
+    "hugh weibgen"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Hugh Weibgen",
+   "cricinfo_id": "1356603",
+   "cricsheet_id": "2535b30f",
+   "espn_id": "1356603",
+   "draft_id": 12344,
+   "auction_id": null
+  },
+  "ci:570854": {
+   "aliases": [
+    "jack wildermuth"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jack Wildermuth",
+   "cricinfo_id": "570854",
+   "cricsheet_id": "f1c61793",
+   "espn_id": "570854",
+   "draft_id": 12345,
+   "auction_id": null
+  },
+  "ci:398666": {
+   "aliases": [
+    "sean abbott",
+    "sean anthony abbott"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Sean Abbott",
+   "cricinfo_id": "398666",
+   "cricsheet_id": "1a2676c5",
+   "espn_id": "398666",
+   "draft_id": 12346,
+   "auction_id": null
+  },
+  "ci:1076377": {
+   "aliases": [
+    "oliver davies",
+    "oliver henry leon davies"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Oliver Davies",
+   "cricinfo_id": "1076377",
+   "cricsheet_id": "0ea54eca",
+   "espn_id": "1076377",
+   "draft_id": 12349,
+   "auction_id": null
+  },
+  "ci:1163855": {
+   "aliases": [
+    "hayden kerr",
+    "hayden lewis kerr"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Hayden Kerr",
+   "cricinfo_id": "1163855",
+   "cricsheet_id": "f422728b",
+   "espn_id": "1163855",
+   "draft_id": 12353,
+   "auction_id": null
+  },
+  "uncapped:riley-kingsell": {
+   "aliases": [
+    "riley kingsell"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Riley Kingsell",
+   "draft_id": 12354,
+   "auction_id": null
+  },
+  "uncapped:fergus-o-neill": {
+   "aliases": [
+    "fergus o neill"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Fergus O'Neill",
+   "draft_id": 12355,
+   "auction_id": null
+  },
+  "ci:1205981": {
+   "aliases": [
+    "corey rocchiccioli"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Corey Rocchiccioli",
+   "cricinfo_id": "1205981",
+   "cricsheet_id": "aa3c7a7a",
+   "espn_id": "1205981",
+   "draft_id": 12357,
+   "auction_id": null
+  },
+  "ci:1512023": {
+   "aliases": [
+    "jake scott"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jake Scott",
+   "cricinfo_id": "1512023",
+   "cricsheet_id": "229962fc",
+   "espn_id": "1512023",
+   "draft_id": 12358,
+   "auction_id": null
+  },
+  "ci:1295846": {
+   "aliases": [
+    "lachlan darryl shaw",
+    "lachlan shaw"
+   ],
+   "tours": [
+    "England tour of Australia 2026 (T20I)",
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lachlan Shaw",
+   "draft_id": 11797,
+   "auction_id": null,
+   "cricinfo_id": "1295846",
+   "cricsheet_id": "b34e4b15",
+   "espn_id": "1295846"
+  },
+  "ci:437669": {
+   "aliases": [
+    "jordan christopher silk",
+    "jordan silk"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jordan Silk",
+   "cricinfo_id": "437669",
+   "cricsheet_id": "7a6dc294",
+   "espn_id": "437669",
+   "draft_id": 12361,
+   "auction_id": null
+  },
+  "uncapped:wes-agar": {
+   "aliases": [
+    "wes agar"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Wes Agar",
+   "draft_id": 12363,
+   "auction_id": null
+  },
+  "ci:501011": {
+   "aliases": [
+    "cameron bancroft"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Cameron Bancroft",
+   "cricinfo_id": "501011",
+   "cricsheet_id": "399b0b94",
+   "espn_id": "501011",
+   "draft_id": 12364,
+   "auction_id": null,
+   "cricbuzz_id": "8489",
+   "cricbuzz_tier": 1
+  },
+  "uncapped:james-bazley": {
+   "aliases": [
+    "james bazley"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "James Bazley",
+   "draft_id": 12365,
+   "auction_id": null
+  },
+  "uncapped:hugo-burdon": {
+   "aliases": [
+    "hugo burdon"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Hugo Burdon",
+   "draft_id": 12368,
+   "auction_id": null
+  },
+  "ci:1081730": {
+   "aliases": [
+    "matthew gilkes"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Matthew Gilkes",
+   "cricinfo_id": "1081730",
+   "cricsheet_id": "d85b0f8b",
+   "espn_id": "1081730",
+   "draft_id": 12370,
+   "auction_id": null
+  },
+  "ci:1088615": {
+   "aliases": [
+    "ryan hadley"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Ryan Hadley",
+   "cricinfo_id": "1088615",
+   "cricsheet_id": "15b39832",
+   "espn_id": "1088615",
+   "draft_id": 12372,
+   "auction_id": null
+  },
+  "uncapped:harry-hoekstra": {
+   "aliases": [
+    "harry hoekstra"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harry Hoekstra",
+   "draft_id": 12373,
+   "auction_id": null
+  },
+  "ci:1393951": {
+   "aliases": [
+    "sam konstas"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Sam Konstas",
+   "cricinfo_id": "1393951",
+   "cricsheet_id": "3c34c9e1",
+   "espn_id": "1393951",
+   "draft_id": 12374,
+   "auction_id": null
+  },
+  "ci:333780": {
+   "aliases": [
+    "nic maddinson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Nic Maddinson",
+   "cricinfo_id": "333780",
+   "cricsheet_id": "44afbf2d",
+   "espn_id": "333780",
+   "draft_id": 12375,
+   "auction_id": null
+  },
+  "uncapped:aidan-oconnor": {
+   "aliases": [
+    "aidan oconnor"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Aidan O’Connor",
+   "draft_id": 12376,
+   "auction_id": null
+  },
+  "uncapped:william-salzmann": {
+   "aliases": [
+    "william salzmann"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "William Salzmann",
+   "draft_id": 12377,
+   "auction_id": null
+  },
+  "ci:219889": {
+   "aliases": [
+    "david warner"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "David Warner",
+   "cricinfo_id": "219889",
+   "cricsheet_id": "dcce6f09",
+   "espn_id": "219889",
+   "draft_id": 12380,
+   "auction_id": null
+  },
+  "uncapped:lachlan-bangs": {
+   "aliases": [
+    "lachlan bangs"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lachlan Bangs",
+   "draft_id": 12381,
+   "auction_id": null
+  },
+  "uncapped:harjas-singh": {
+   "aliases": [
+    "harjas singh"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harjas Singh",
+   "draft_id": 12385,
+   "auction_id": null
+  },
+  "uncapped:mackenzie-harvey": {
+   "aliases": [
+    "mackenzie harvey"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Mackenzie Harvey",
+   "draft_id": 12386,
+   "auction_id": null
+  },
+  "uncapped:thomas-kelly": {
+   "aliases": [
+    "thomas kelly"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Thomas Kelly",
+   "draft_id": 12387,
+   "auction_id": null
+  },
+  "ci:785323": {
+   "aliases": [
+    "nathan mcandrew"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Nathan McAndrew",
+   "cricinfo_id": "785323",
+   "cricsheet_id": "38c276e1",
+   "espn_id": "785323",
+   "draft_id": 12388,
+   "auction_id": null
+  },
+  "ci:713195": {
+   "aliases": [
+    "harry nielsen"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Harry Nielsen",
+   "cricinfo_id": "713195",
+   "cricsheet_id": "0ea1455a",
+   "espn_id": "713195",
+   "draft_id": 12389,
+   "auction_id": null
+  },
+  "uncapped:mitchell-perry": {
+   "aliases": [
+    "mitchell perry"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Mitchell Perry",
+   "draft_id": 12390,
+   "auction_id": null
+  },
+  "uncapped:lloyd-pope": {
+   "aliases": [
+    "lloyd pope"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Lloyd Pope",
+   "draft_id": 12391,
+   "auction_id": null
+  },
+  "uncapped:jason-sangha": {
+   "aliases": [
+    "jason sangha"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jason Sangha",
+   "draft_id": 12392,
+   "auction_id": null
+  },
+  "uncapped:ben-stokes": {
+   "aliases": [
+    "ben stokes"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Ben Stokes",
+   "draft_id": 12395,
+   "auction_id": null
+  },
+  "uncapped:tom-straker": {
+   "aliases": [
+    "tom straker"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tom Straker",
+   "draft_id": 12396,
+   "auction_id": null
+  },
+  "ci:837611": {
+   "aliases": [
+    "henry thornton"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Henry Thornton",
+   "cricinfo_id": "837611",
+   "cricsheet_id": "055be93a",
+   "espn_id": "837611",
+   "draft_id": 12397,
+   "auction_id": null
+  },
+  "ci:1499149": {
+   "aliases": [
+    "jerrssis wadia"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jerrssis Wadia",
+   "cricinfo_id": "1499149",
+   "cricsheet_id": "6ef38020",
+   "espn_id": "1499149",
+   "draft_id": 12398,
+   "auction_id": null
+  },
+  "ci:1469223": {
+   "aliases": [
+    "marcus bean"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Marcus Bean",
+   "cricinfo_id": "1469223",
+   "cricsheet_id": "d0eb7868",
+   "espn_id": "1469223",
+   "draft_id": 12399,
+   "auction_id": null
+  },
+  "uncapped:iain-carlisle": {
+   "aliases": [
+    "iain carlisle"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Iain Carlisle",
+   "draft_id": 12400,
+   "auction_id": null
+  },
+  "ci:779929": {
+   "aliases": [
+    "nick hobson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Nick Hobson",
+   "cricinfo_id": "779929",
+   "cricsheet_id": "4312e0fd",
+   "espn_id": "779929",
+   "draft_id": 12405,
+   "auction_id": null
+  },
+  "uncapped:will-prestwidge": {
+   "aliases": [
+    "will prestwidge"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Will Prestwidge",
+   "draft_id": 12410,
+   "auction_id": null
+  },
+  "ci:533042": {
+   "aliases": [
+    "billy stanlake"
+   ],
+   "tours": [
+    "Australia tour of South Africa 2026/27 (ODI)",
+    "Big Bash League 2026-27"
+   ],
+   "display": "Billy Stanlake",
+   "draft_id": 11118,
+   "auction_id": null,
+   "cricinfo_id": "533042",
+   "cricsheet_id": "6834d1f2",
+   "espn_id": "533042"
+  },
+  "uncapped:tim-ward": {
+   "aliases": [
+    "tim ward"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tim Ward",
+   "draft_id": 12413,
+   "auction_id": null
+  },
+  "ci:781285": {
+   "aliases": [
+    "jake weatherald"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Jake Weatherald",
+   "cricinfo_id": "781285",
+   "cricsheet_id": "edc7ddb6",
+   "espn_id": "781285",
+   "draft_id": 12414,
+   "auction_id": null
+  },
+  "uncapped:beau-webster": {
+   "aliases": [
+    "beau webster"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Beau Webster",
+   "draft_id": 12415,
+   "auction_id": null
+  },
+  "uncapped:austin-anlezark": {
+   "aliases": [
+    "austin anlezark"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Austin Anlezark",
+   "draft_id": 12418,
+   "auction_id": null
+  },
+  "ci:557295": {
+   "aliases": [
+    "hilton cartwright"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Hilton Cartwright",
+   "cricinfo_id": "557295",
+   "cricsheet_id": "ab965cad",
+   "espn_id": "557295",
+   "draft_id": 12419,
+   "auction_id": null
+  },
+  "ci:901155": {
+   "aliases": [
+    "liam hatcher"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Liam Hatcher",
+   "cricinfo_id": "901155",
+   "cricsheet_id": "8f3fde65",
+   "espn_id": "901155",
+   "draft_id": 12421,
+   "auction_id": null
+  },
+  "ci:939091": {
+   "aliases": [
+    "blake macdonald"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Blake Macdonald",
+   "cricinfo_id": "939091",
+   "cricsheet_id": "28147cdc",
+   "espn_id": "939091",
+   "draft_id": 12422,
+   "auction_id": null
+  },
+  "uncapped:todd-murphy": {
+   "aliases": [
+    "todd murphy"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Todd Murphy",
+   "draft_id": 12424,
+   "auction_id": null
+  },
+  "ci:1062334": {
+   "aliases": [
+    "matthew spoors"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Matthew Spoors",
+   "cricinfo_id": "1062334",
+   "cricsheet_id": "da4a1e46",
+   "espn_id": "1062334",
+   "draft_id": 12429,
+   "auction_id": null
+  },
+  "ci:590326": {
+   "aliases": [
+    "mitchell swepson"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Mitchell Swepson",
+   "cricinfo_id": "590326",
+   "cricsheet_id": "86b4bf88",
+   "espn_id": "590326",
+   "draft_id": 12430,
+   "auction_id": null
+  },
+  "ci:1295847": {
+   "aliases": [
+    "tom whitney"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Tom Whitney",
+   "cricinfo_id": "1295847",
+   "cricsheet_id": "97af3515",
+   "espn_id": "1295847",
+   "draft_id": 12432,
+   "auction_id": null
+  },
+  "uncapped:macalister-wright": {
+   "aliases": [
+    "macalister wright"
+   ],
+   "tours": [
+    "Big Bash League 2026-27"
+   ],
+   "display": "Macalister Wright",
+   "draft_id": 12433,
+   "auction_id": null
+  },
+  "ci:683445": {
+   "aliases": [
+    "sathya sandeepani"
+   ],
+   "tours": [
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
+   ],
+   "display": "Sathya Sandeepani",
+   "cricinfo_id": "683445",
+   "cricsheet_id": "a3c9ef5f",
+   "espn_id": "683445",
+   "draft_id": 12445,
+   "auction_id": null
+  },
+  "uncapped:tharuka-shehani": {
+   "aliases": [
+    "tharuka shehani"
+   ],
+   "tours": [
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
+   ],
+   "display": "Tharuka Shehani",
+   "draft_id": 12447,
+   "auction_id": null
+  },
+  "uncapped:chethana-vimukthi": {
+   "aliases": [
+    "chethana vimukthi"
+   ],
+   "tours": [
+    "Australia Women tour of Sri Lanka 2026 (ODI)"
+   ],
+   "display": "Chethana Vimukthi",
+   "draft_id": 12448,
    "auction_id": null
   }
  }
