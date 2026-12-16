@@ -5172,7 +5172,7 @@
    "draft_id": 10116,
    "auction_id": 7269,
    "cricbuzz_id": "8422",
-   "cricbuzz_tier": 15
+   "cricbuzz_tier": 16
   },
   "ci:698143": {
    "aliases": [
@@ -5856,7 +5856,9 @@
    "espn_id": "720471",
    "display": "Ishan Kishan",
    "draft_id": 10148,
-   "auction_id": 183
+   "auction_id": 183,
+   "cricbuzz_id": "10276",
+   "cricbuzz_tier": 1
   },
   "ci:642519": {
    "aliases": [
@@ -5979,7 +5981,9 @@
    "espn_id": "1125976",
    "display": "Arshdeep Singh",
    "draft_id": 10154,
-   "auction_id": 13
+   "auction_id": 13,
+   "cricbuzz_id": "13217",
+   "cricbuzz_tier": 1
   },
   "ci:1312645": {
    "aliases": [
@@ -7344,7 +7348,7 @@
    "draft_id": 10284,
    "auction_id": 1386,
    "cricbuzz_id": "10939",
-   "cricbuzz_tier": 9
+   "cricbuzz_tier": 10
   },
   "ci:1075863": {
    "aliases": [
@@ -7437,7 +7441,7 @@
    "draft_id": 10289,
    "auction_id": 2470,
    "cricbuzz_id": "14251",
-   "cricbuzz_tier": 10
+   "cricbuzz_tier": 11
   },
   "ci:1186658": {
    "aliases": [
@@ -7526,7 +7530,7 @@
    "draft_id": 10295,
    "auction_id": 2253,
    "cricbuzz_id": "15067",
-   "cricbuzz_tier": 9
+   "cricbuzz_tier": 10
   },
   "ci:1126045": {
    "aliases": [
@@ -7704,7 +7708,7 @@
    "draft_id": 10305,
    "auction_id": 660,
    "cricbuzz_id": "9494",
-   "cricbuzz_tier": 2
+   "cricbuzz_tier": 3
   },
   "ci:629076": {
    "aliases": [
@@ -7783,7 +7787,7 @@
    "draft_id": 10309,
    "auction_id": 3185,
    "cricbuzz_id": "13694",
-   "cricbuzz_tier": 9
+   "cricbuzz_tier": 10
   },
   "ci:355269": {
    "aliases": [
@@ -8108,7 +8112,7 @@
    "draft_id": 10327,
    "auction_id": null,
    "cricbuzz_id": "10926",
-   "cricbuzz_tier": 13
+   "cricbuzz_tier": 14
   },
   "ci:49764": {
    "aliases": [
@@ -8221,7 +8225,7 @@
    "draft_id": 10333,
    "auction_id": 8722,
    "cricbuzz_id": "10938",
-   "cricbuzz_tier": 8
+   "cricbuzz_tier": 9
   },
   "ci:1364328": {
    "aliases": [
@@ -8804,7 +8808,7 @@
    "draft_id": 10368,
    "auction_id": 2469,
    "cricbuzz_id": "15081",
-   "cricbuzz_tier": 8
+   "cricbuzz_tier": 9
   },
   "ci:596436": {
    "aliases": [
@@ -8917,7 +8921,7 @@
    "draft_id": 10374,
    "auction_id": null,
    "cricbuzz_id": "8393",
-   "cricbuzz_tier": 7
+   "cricbuzz_tier": 8
   },
   "ci:352048": {
    "aliases": [
@@ -15380,7 +15384,9 @@
    "cricsheet_id": "8ee36b18",
    "espn_id": "1028655",
    "draft_id": 11052,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "13682",
+   "cricbuzz_tier": 1
   },
   "ci:372116": {
    "aliases": [
@@ -15710,7 +15716,9 @@
    "cricsheet_id": "b4b99816",
    "espn_id": "1070173",
    "draft_id": 11183,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "11808",
+   "cricbuzz_tier": 1
   },
   "ci:422108": {
    "aliases": [
@@ -15727,7 +15735,9 @@
    "cricsheet_id": "b17e2f24",
    "espn_id": "422108",
    "draft_id": 11184,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "8733",
+   "cricbuzz_tier": 1
   },
   "uncapped:auqib-nabi": {
    "aliases": [
@@ -15774,7 +15784,9 @@
    "cricsheet_id": "99258814",
    "espn_id": "1287033",
    "draft_id": 11187,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "22141",
+   "cricbuzz_tier": 1
   },
   "ci:234675": {
    "aliases": [
@@ -15790,7 +15802,9 @@
    "cricsheet_id": "fe93fd9d",
    "espn_id": "234675",
    "draft_id": 11188,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "587",
+   "cricbuzz_tier": 1
   },
   "ci:1151278": {
    "aliases": [
@@ -15838,7 +15852,9 @@
    "cricsheet_id": "ba607b88",
    "espn_id": "253802",
    "draft_id": 11191,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "1413",
+   "cricbuzz_tier": 1
   },
   "ci:559235": {
    "aliases": [
@@ -15856,7 +15872,9 @@
    "cricsheet_id": "8d2c70ad",
    "espn_id": "559235",
    "draft_id": 11192,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "8292",
+   "cricbuzz_tier": 1
   },
   "ci:940973": {
    "aliases": [
@@ -15910,7 +15928,9 @@
    "cricsheet_id": "aad0c365",
    "espn_id": "1175496",
    "draft_id": 11195,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "14701",
+   "cricbuzz_tier": 1
   },
   "ci:34102": {
    "aliases": [
@@ -15928,7 +15948,9 @@
    "cricsheet_id": "740742ef",
    "espn_id": "34102",
    "draft_id": 11197,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "576",
+   "cricbuzz_tier": 1
   },
   "ci:701227": {
    "aliases": [
@@ -16412,7 +16434,9 @@
    "cricsheet_id": "462411b3",
    "espn_id": "625383",
    "draft_id": 11292,
-   "auction_id": null
+   "auction_id": null,
+   "cricbuzz_id": "9311",
+   "cricbuzz_tier": 1
   },
   "ci:1449074": {
    "aliases": [
@@ -16448,19 +16472,6 @@
    ],
    "display": "Sohan de Livera",
    "draft_id": 11305,
-   "auction_id": null
-  },
-  "uncapped:sineth-jayawardena": {
-   "aliases": [
-    "sineth jayawardena"
-   ],
-   "tours": [
-    "Asian Games 2026",
-    "Sri Lanka tour of Pakistan 2026 (T20I)",
-    "Sri Lanka tour of India 2026 (T20I)"
-   ],
-   "display": "Sineth Jayawardena",
-   "draft_id": 11314,
    "auction_id": null
   },
   "uncapped:al-islam": {
@@ -21279,6 +21290,23 @@
    "cricinfo_id": "1415033",
    "cricsheet_id": "46804558",
    "espn_id": "1415033"
+  },
+  "ci:1302642": {
+   "aliases": [
+    "mahabalage sineth lakvan mario jayawardena",
+    "sineth jayawardena"
+   ],
+   "tours": [
+    "Asian Games 2026",
+    "Sri Lanka tour of India 2026 (T20I)",
+    "Sri Lanka tour of Pakistan 2026 (T20I)"
+   ],
+   "display": "Sineth Jayawardena",
+   "draft_id": 11314,
+   "auction_id": null,
+   "cricinfo_id": "1302642",
+   "cricsheet_id": "e4bf3570",
+   "espn_id": "1302642"
   }
  }
 }
